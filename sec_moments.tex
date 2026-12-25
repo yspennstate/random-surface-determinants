@@ -1,0 +1,81 @@
+\section{Moments and the mean}\label{sec:moments}
+
+By \eqref{eq:repr} and $S(t)-1=\sum_{j\ge1}e^{-t\lambda_j}-Ap(t)$,
+\begin{equation}\label{eq:split}
+D_X=\gamma_0+\log T-U-W+Q,
+\end{equation}
+\phantomsection\label{nd:YWQ}where $U=\sum_\gamma F_T(\ell_\gamma)$, $W=\sum_{j\ge1}E_1(T\lambda_j)$ with $E_1(x)=\int_x^\infty e^{-t}\,dt/t$, and $Q=A\int_T^\infty p(t)\,dt/t$, so that $0\le Q\le4(g-1)e^{-T/4}/T^2\le1/g$ for $g$ large. \phantomsection\label{nd:Us}We split $U=U_{\mathrm s}+R_1+R'_1+U_{\mathrm{vl}}$: the geodesics with $\ell\le1$; those of $R_1$ and $R'_1$ as in \cref{sec:law} with $a=1$; and those with $\ell>4T$. By \cref{lem:moments}, $\E R_1=M_1+O(g^{-1/2})$, $\Var R_1\le C$ and $M_1=\log T+O(1)$. Besides \eqref{eq:Rprime} we have, on every surface, $R'_1\le CgT$, because $F_T(\ell)\le 6e^{-\ell}$ and there are $O(ge^L)$ geodesics of length at most $L$.
+
+\subsection{Small eigenvalues}
+
+\begin{lemma}\label{lem:small}
+Let $N_\delta=\#\{j\ge1:\lambda_j<\delta\}$. For every $\eta>0$ there is $\delta>0$ with $\E N_\delta\le Cg^{-1+\eta}$.
+\end{lemma}
+
+\begin{proof}
+Wu and Xue \cite[display~(56) and Lemma~22]{WXgap} construct a test function, supported in $[-4\log g,4\log g]$ and with non-negative transform on $\R\cup i\R$, such that the expectation of its transform summed over the eigenvalues below $\sigma(1-\sigma)$ is at most $g^{1+4\varepsilon_1}(\log g)^{68}$, while at an eigenvalue $\lambda_j<\delta$ the transform is at least $C_\varepsilon g^{4(1-\varepsilon)\sqrt{1/4-\delta}}\log g$. With $\sigma=1-2\delta$, so that $\sigma(1-\sigma)\ge\delta$, this gives
+\[
+\E N_\delta\le Cg^{1+4\varepsilon_1-4(1-\varepsilon)\sqrt{1/4-\delta}}(\log g)^{67},
+\]
+and the exponent tends to $-1$ as $\delta,\varepsilon,\varepsilon_1\to0$. (Here the estimate is used in expectation, where \cite{WXgap} apply Markov's inequality.)
+\end{proof}
+
+Fix $\eta>0$, take $\delta$ as in the lemma and $K\ge\max(9,2/\delta)$. \phantomsection\label{nd:Lsys}Let $\mathsf L=\log^+(1/\sys)$ and write $W=W_{\mathrm{hi}}+W_{\mathrm{lo}}$ according to $\lambda_j\ge\delta$ or $<\delta$. For $t\ge1$, $\sum_{\lambda_j\ge\delta}e^{-t\lambda_j}\le e^{-(t-1)\delta}(Ap(1)+S(1))$, where $Ap(1)\le g$ and $S(1)\le Cg(1+\mathsf L)$. Hence, using $E_1(T\lambda)=\int_T^\infty e^{-t\lambda}\,dt/t$,
+\begin{equation}\label{eq:Whi}
+W_{\mathrm{hi}}\le C_\delta\,g^{1-K\delta}(1+\mathsf L)\le C(1+\mathsf L)/g .
+\end{equation}
+For the rest, $E_1(x)\le\log(1+1/x)$. By \cite[Proposition~4.6]{Mir13} the \phantomsection\label{nd:cheeger}Cheeger constant $h$ satisfies $h\ge h_*/(1+h_*)$, where $h_*$ is the geodesic Cheeger constant; every separating multicurve has length at least $\sys$ and cuts off at most half of the area, so Cheeger's inequality gives $\lambda_1\ge c\min(1,\sys)^2/g^2$. Since there are at most $2g-3$ non-zero eigenvalues below $1/4$ \cite{OR},
+\begin{equation}\label{eq:Wlo}
+W_{\mathrm{lo}}\le CN_\delta(\log g+\mathsf L),\qquad N_\delta\le 2g-3.
+\end{equation}
+Finally, for $x\le1$ the integration formula and \eqref{eq:V1} give $\PP(\sys\le x)\le Cx^2$. So $\PP(\mathsf L>y)\le Ce^{-2y}$, every moment of $\mathsf L$ is bounded uniformly in $g$, and $\E\,\mathsf L1_{\{\mathsf L>y\}}\le C(y+1)e^{-2y}$.
+
+\subsection{Proof of the moment bound}
+
+\begin{proof}[Proof of $\sup_g\E\abs{D_{X_g}}^b<\infty$ for $b<2$]
+We may take $1\le b<2$ and $\eta=(2-b)/4$. \phantomsection\label{nd:norm}Write $\norm\cdot$ for the $L^b$ norm. Take $g$ large. By \eqref{eq:split}, $\norm{D}$ is at most
+\[
+\abs{\gamma_0+\log T-M_1}+\abs{M_1-\E R_1}+\norm{\E R_1-R_1}+\norm{U_{\mathrm s}}+\norm{R'_1}+\norm{U_{\mathrm{vl}}}+\norm W+\norm Q .
+\]
+The first term is $O(1)$, the second and the last are $o(1)$, the third is at most $(\Var R_1)^{1/2}$, and $U_{\mathrm{vl}}\to0$ uniformly by \eqref{eq:verylong}.
+
+For $R'_1$ we have $\E R_1'^{\,b}\le(CgT)^{b-1}\E R'_1\le Cg^{b-2}(\log g)^{c}\to0$.
+
+For $W$, $\E W_{\mathrm{hi}}^b\to0$ by \eqref{eq:Whi}, and by \eqref{eq:Wlo} $\E W_{\mathrm{lo}}^b\le C\bigl((\log g)^b\,\E N_\delta^b+\E N_\delta^b\mathsf L^b\bigr)$. Since $N_\delta^b\le(2g)^{b-1}N_\delta$, the first term is at most $Cg^{b-2+\eta}(\log g)^b\to0$. For the second take $q>1$ with $bq\le2-2\eta$ and $p=q/(q-1)$; then $\E N_\delta^b\mathsf L^b\le(\E N_\delta^{bq})^{1/q}(\E\mathsf L^{bp})^{1/p}$ and $\E N_\delta^{bq}\le(2g)^{bq-1}\E N_\delta\le Cg^{bq-2+\eta}\to0$.
+
+For $U_{\mathrm s}$, we have $F_T\le f$ and $\ell f(\ell)$ is bounded on $(0,1]$, so $U_{\mathrm s}\le CH_1$ with \phantomsection\label{nd:H1}$H_1=\sum_{\ell_\gamma\le1}1/\ell_\gamma$. Since $x\mapsto x^{b-1}$ is subadditive,
+\[
+H_1^b\le\sum_\gamma\ell_\gamma^{-b}+\sum_{\gamma\ne\gamma'}\ell_\gamma^{-1}\ell_{\gamma'}^{1-b}.
+\]
+The geodesics of length at most $1$ are simple and disjoint \cite[Theorem~13]{WXpgt}. The expectation of the first sum is $\frac12\int_0^1x^{1-b}V_{g-1,2}(x,x)/V_g\,dx$ plus separating terms of size $O(1/g)$, and is bounded because $b<2$. For the double sum, cutting along the two curves leaves $q\in\{1,2,3\}$ pieces $(g_i,n_i)$ with $\sum n_i=4$ and $\sum(2g_i-2+n_i)=2g-2$, and by the integration formula and \eqref{eq:V1} its expectation is at most
+\[
+C\Bigl(\sum_{\text{types}}\frac{\prod V_{g_i,n_i}}{V_g}\Bigr)\int_0^1s(x)^2\,dx\int_0^1y^{2-b}s(y)^2\,dy .
+\]
+The type $q=1$ gives $V_{g-2,4}/V_g\to1$, and for $q=2,3$ \cite[Lemma~18]{WXgap} gives $O(g^{1-q})$. Hence $\E\abs{D_{X_g}}^b$ is bounded for large $g$.
+
+For each fixed $g$ take $T=1$ in \eqref{eq:split}. The counting bound and the decay of $F_1$ give $\abs{D_X}\le C_g(1+H_1+\mathsf L)$ on all of moduli space, and $\E H_1^b$, $\E\,\mathsf L^b$ are finite by the computations above.
+\end{proof}
+
+A bound for every $b<2$ gives uniform integrability of $\abs{D_{X_g}}^b$ for every $b<2$, so with \cref{thm:law}(a) the moments converge.
+
+\subsection{The mean}
+
+\begin{proof}[Proof of the rest of \cref{thm:moments}]
+\phantomsection\label{nd:sbar}Let $\bar s(t)$ be the Poisson mean of $S(t)$, the sum over geodesics replaced by the integral against $\nu$. The term $k=1$ equals $\operatorname{erf}(\sqrt t/2)$, by two Gaussian integrals; in the terms $k\ge2$ the integrand is $2\sinh^2(\ell/2)/\sinh(k\ell/2)\le2\tanh(\ell/2)/k$, which gives at most $C\sqrt t\,e^{-t/4}$. So $\abs{\bar s(t)-1}\le C(1+\sqrt t)e^{-t/4}$, $\bar s(t)\le C\sqrt t$ near $0$, and $\int_0^\infty F_T\,d\nu=\int_0^T\bar s(t)\,dt/t$. With
+\[
+\mu=\gamma_0-\int_0^1\bar s(t)\,\frac{dt}t-\int_1^\infty(\bar s(t)-1)\,\frac{dt}t
+\]
+this gives $\int_0^\infty F_T\,d\nu=\gamma_0+\log T-\mu+O(e^{-T/4})$. On the other hand $\int F_T\,d\nu=\int_0^aF_T\,d\nu+M_a$, and $F_T\nearrow f$, so by \eqref{eq:M} $\lim_T(\int F_T\,d\nu-\log T)=\int_0^af\,d\nu-\log a+O(e^{-a})$. Letting $a\to\infty$ shows $\mu=\E\Lambda$, and therefore
+\begin{equation}\label{eq:FTmean}
+\int_0^\infty F_T\,d\nu=\gamma_0+\log T-\E\Lambda+O(e^{-T/4}).
+\end{equation}
+The formula \eqref{eq:mean} is proved in \cref{sec:phi}. By \eqref{eq:split}, $\E D_{X_g}=\gamma_0+\log T-\E U-\E W+\E Q$. For the simple non-separating curves with $\ell\le4T$, \eqref{eq:V1} gives $\frac12x\,V_{g-1,2}(x,x)/V_g\,dx=(1+O((1+x^2)/g))\,\nu(dx)$, and $F_T\,d\nu\le C\,dx/x$ for $x\ge1$, so their mean is $\int_0^{4T}F_T\,d\nu+O(T^2/g)$. Separating simple curves give $O((\log T)/g)$, non-simple geodesics $O((\log g)^c/g)$, geodesics longer than $4T$ are negligible on every surface, and $\int_{4T}^\infty F_T\,d\nu$ is $o(1/g)$. Hence $\E U=\int F_T\,d\nu+O((\log g)^c/g)$. Next $\E W_{\mathrm{hi}}=O(1/g)$, and with $y=2\log g$,
+\[
+\E N_\delta\mathsf L\le y\,\E N_\delta+2g\,\E\,\mathsf L1_{\{\mathsf L>y\}}\le y\,\E N_\delta+O(g^{-3}\log g),
+\]
+so $\E W_{\mathrm{lo}}\le Cg^{-1+\eta}\log g$. Finally $\E Q\le1/g$. With \eqref{eq:FTmean} this gives $\E D_{X_g}=\E\Lambda+O(g^{-1+\eta}\log g)$, and $\eta$ is arbitrary.
+\end{proof}
+
+\begin{remark}
+The only error term above not of size $(\log g)^c/g$ comes from the small eigenvalues. We do not know a rate for the distance between the laws of $D_{X_g}$ and $\Lambda$: it would need a quantitative Poisson approximation of the set of lengths below $c\log g$.
+\end{remark}

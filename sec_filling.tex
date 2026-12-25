@@ -1,0 +1,182 @@
+\section{Filling geodesics on a surface with boundary}\label{sec:fill}
+
+Throughout this section $Y$ is as in \cref{thm:fill}; its area is $2\pi m$ and its boundary curves have lengths \phantomsection\label{nd:lj}$\ell_j$, with \phantomsection\label{nd:u}$u=\sum_j\ell_j$. An \emph{arc} is a homotopy class, with endpoints free to move on $\partial Y$, of essential simple arcs. We write $a$ for the class and for its geodesic representative, the orthogeodesic, and \phantomsection\label{nd:la}$\ell_a$ for the length of the latter.
+
+\subsection{Two facts about orthogeodesics}
+
+\begin{lemma}\label{lem:short}
+There is an arc $a$ with $\sinh(\ell_a/2)\le 2\pi m/u$.
+\end{lemma}
+
+\begin{proof}
+Let $a$ be a shortest orthogeodesic and $d=\ell_a/2$. Suppose two different segments of length less than $d$, each leaving $\partial Y$ perpendicularly, end at the same point. Following one and returning along the other is a path from $\partial Y$ to $\partial Y$ of length less than $2d$. If it is essential, its class contains an orthogeodesic shorter than $2d$, which is impossible. If it is not, then in the universal cover the two segments are perpendiculars from one point to one boundary line, so they coincide. Hence the half-collars of width $d$ about the boundary curves are embedded and disjoint. Their total area is $u\sinh d$, which is therefore at most $2\pi m$. Finally $a$ is simple: if $a(s)=a(t)$ with $s<t$, the path $a[0,s]$ followed by $a[t,\ell_a]$ is shorter than $\ell_a$, so it is inessential; then its two pieces are perpendiculars from one point to one boundary line, they coincide, and $a$ would retrace itself.
+\end{proof}
+
+\begin{lemma}\label{lem:collar}
+If an orthogeodesic $a$ ends on a boundary curve of length $c$, then $\sinh\ell_a\ge 1/\sinh(c/2)$.
+\end{lemma}
+
+\begin{proof}
+\phantomsection\label{nd:Bline}In the universal cover let $B$ be a boundary line over that curve, $B'$ the boundary line at the other end of the lift of $a$, and \phantomsection\label{nd:h}$h$ the deck translation of length $c$ along $B$. The lines $B'$ and $hB'$ are distinct boundary lines: they are disjoint and neither separates the other from $B$. Hence their orthogonal projections to $B$ are disjoint (\cref{fig:proj}). The projection of $B'$ is an interval of half-length $p$ with $\sinh p\,\sinh\ell_a=1$. So $c\ge 2p$.
+\end{proof}
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[scale=1.25]
+\draw[gray] (-0.3,0)--(5.2,0);
+\draw[thick] (0,0)--(0,4.9);
+\node[left] at (0,4.6) {$B$};
+\draw[thick,blue!70!black] (0.6,0) arc (180:0:0.3);
+\node[blue!70!black] at (0.9,0.52) {$B'$};
+\draw[thick,red!70!black] (2.0,0) arc (180:0:1.0);
+\node[red!70!black] at (3.0,1.22) {$hB'$};
+\foreach \r/\c in {0.6/blue!70!black,1.2/blue!70!black,2.0/red!70!black,4.0/red!70!black}
+  {\draw[dashed,\c] (\r,0) arc (0:90:\r); \fill[\c] (0,\r) circle (1.3pt);}
+\draw[decorate,decoration={brace,amplitude=4pt},blue!70!black] (-0.15,0.6)--(-0.15,1.2) node[midway,left=4pt] {$2p$};
+\draw[decorate,decoration={brace,amplitude=4pt},red!70!black] (-0.15,2.0)--(-0.15,4.0) node[midway,left=4pt] {$2p$};
+\end{tikzpicture}
+\caption{Upper half plane with $B$ the imaginary axis. The projections of two disjoint, non-nested geodesics to $B$ (dashed arcs are the perpendiculars from their endpoints) are disjoint intervals.}\label{fig:proj}
+\end{figure}
+
+\subsection{Strip deformations}
+Let \phantomsection\label{nd:Gamma}$S=\HH^2/\Gamma$ be $Y$ with funnels attached and extend $a$ to a complete geodesic $\hat a$ of $S$. The lifts of $\hat a$ are disjoint geodesics of $\HH^2$; on each, the \emph{waist} is the midpoint of the lift of $a$. Fix a point $x_0$ off the lifts. For a lift $L$ crossed in a given direction \phantomsection\label{nd:gL}let $g_L(t)$ be the hyperbolic translation of length $t$ along the perpendicular to $L$ at its waist, oriented in the direction of crossing. For $h\in\Gamma$, if the segment $[x_0,hx_0]$ crosses $L_1,\dots,L_n$ in this order, put
+\[
+\rho_t(h)=g_{L_1}(t)\,g_{L_2}(t)\cdots g_{L_n}(t)\,h .
+\]
+The lifts cut $\HH^2$ into regions that form a tree, and equivariance of lifts and waists shows that $\rho_t$ is a representation of $\Gamma$. For small $t$ it is the holonomy of a hyperbolic surface of the same type with geodesic boundary. This is Thurston's strip deformation (\cref{fig:strip}) \cite{Thurston,PT,DGK,Gue}, and \phantomsection\label{nd:va}$v_a=\frac{d}{dt}\rho_t\big|_{t=0}$ is a tangent vector to the Teichm\"uller space \phantomsection\label{nd:T}$\cT(Y)$ of hyperbolic structures with geodesic boundary of free lengths, depending smoothly on the point.
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[scale=1.0]
+\draw[thick] (0,0) circle (2.3);
+\draw[thick,blue!70!black] (90:2.3) .. controls (0.05,0.6) and (0.05,-0.6) .. (270:2.3);
+\draw[thick,gray] (20:2.3) .. controls (0.9,0.25) and (-0.9,0.25) .. (160:2.3);
+\fill[blue!70!black] (0.04,0) circle (2pt) node[below right] {waist};
+\fill (0.04,0.31) circle (1.6pt);
+\node[above right] at (0.05,0.36) {$q$};
+\node at (0.3,-1.6) {$L$};
+\node at (1.1,0.95) {axis of $\gamma$};
+\draw[-{Latex},thick,red!70!black] (-1.3,0)--(1.3,0);
+\node[red!70!black,below] at (-0.9,0) {$g_L(t)$};
+\end{tikzpicture}
+\qquad
+\begin{tikzpicture}[scale=1.0]
+\fill[orange!25] (90:2.3) .. controls (-0.55,0.7) and (0,0.05) .. (0,0) .. controls (0,-0.05) and (-0.55,-0.7) .. (270:2.3) -- (270:2.3) .. controls (0.55,-0.7) and (0,-0.05) .. (0,0) .. controls (0,0.05) and (0.55,0.7) .. (90:2.3);
+\draw[thick] (0,0) circle (2.3);
+\draw[thick,blue!70!black] (90:2.3) .. controls (-0.55,0.7) and (0,0.05) .. (0,0) .. controls (0,-0.05) and (-0.55,-0.7) .. (270:2.3);
+\draw[thick,blue!70!black] (90:2.3) .. controls (0.55,0.7) and (0,0.05) .. (0,0) .. controls (0,-0.05) and (0.55,-0.7) .. (270:2.3);
+\node at (0,-2.65) {inserted strip};
+\end{tikzpicture}
+\caption{Left: a lift $L$ of the arc, its waist, and the direction of the translation $g_L(t)$. Right: to first order the deformation inserts a strip along $L$ that is narrowest at the waist, so every curve crossing it gets longer. We use the opposite direction.}\label{fig:strip}
+\end{figure}
+
+\begin{lemma}\label{lem:deriv}
+For every closed geodesic $\gamma$,
+\begin{equation}\label{eq:A1}
+d\ell_\gamma(v_a)=\sum_{q\in\gamma\cap a}\cosh d_q\,\sin\theta_q ,
+\end{equation}
+where $d_q$ is the distance from $q$ to the waist and $\theta_q\in(0,\pi)$ the angle between $\gamma$ and $a$ at $q$. For a boundary curve $\theta_q=\pi/2$ and $d_q=\ell_a/2$, so that $du(v_a)=2\cosh(\ell_a/2)$.
+\end{lemma}
+
+\begin{proof}
+Let $h\in\Gamma$ be hyperbolic with translation length $l$ and $Z\in\mathfrak{sl}_2(\R)$. The derivative at $t=0$ of the translation length of $\exp(tZ)h$ equals $\langle K_Z(q),e(q)\rangle$, where $K_Z$ is the Killing field of $Z$, $q$ is any point of the axis of $h$ and $e$ is the unit tangent of the axis. Indeed, after a conjugation $h=\operatorname{diag}(e^{l/2},e^{-l/2})$. The trace gives $dl=2Z_{11}$, the field of $\operatorname{diag}(Z_{11},-Z_{11})$ is translation at speed $2Z_{11}$ along the axis, and the off-diagonal part of $K_Z$ is orthogonal to the axis. Take $x_0$ on the axis of $h$. Then $\frac{d}{dt}\rho_t(h)h^{-1}$ at $0$ is the sum of the generators $K_i$ of the $g_{L_i}$, and each term may be evaluated at its own point $q_i$, where the axis meets $L_i$. The field $K_i(q_i)$ is normal to $L_i$ and has length $\cosh d_{q_i}$, which gives \eqref{eq:A1}. A boundary curve meets $a$ at the ends of $a$, at right angles, and $a$ has two ends.
+\end{proof}
+
+\begin{lemma}\label{lem:angle}
+If $\gamma$ is not a boundary curve, every term of \eqref{eq:A1} is at least $1/\cosh(\ell_a/2)$.
+\end{lemma}
+
+\begin{proof}
+\phantomsection\label{nd:q}Let $q$ lie on a lift of $a$, at distances $s\le\ell_a-s$ from its two ends, which lie on boundary lines perpendicular to the lift. The axis of $\gamma$ stays in the convex core and crosses neither line. By the formula for the angle of parallelism (\cref{fig:par}) this forces $\sin\theta\ge1/\cosh s$. With $r=\ell_a/2$ the distance from $q$ to the waist is $r-s$, and
+\[
+\cosh(r-s)\sin\theta\ge\frac{\cosh(r-s)}{\cosh s}=\cosh r-\sinh r\tanh s\ge\cosh r-\sinh r\tanh r=\frac1{\cosh r}.\qedhere
+\]
+\end{proof}
+
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[scale=1.1]
+\draw[thick] (-3,0)--(3,0);
+\fill (-3,0) circle (1pt); \fill (3,0) circle (1pt);
+\draw[very thick,gray] (-3,2) .. controls (-2.55,0.8) and (-2.55,-0.8) .. (-3,-2);
+\draw[very thick,gray] (3,2) .. controls (2.55,0.8) and (2.55,-0.8) .. (3,-2);
+\node[left] at (-3,1.7) {$B_1$};
+\node[right] at (3,1.7) {$B_2$};
+\fill (-0.9,0) circle (1.6pt) node[below] {$q$};
+\fill[blue!70!black] (0,0) circle (1.6pt) node[below] {waist};
+\draw[thick,red!70!black] (-2.7,-1.55) .. controls (-1.5,-0.35) and (-0.3,0.45) .. (2.2,1.55);
+\node[red!70!black,above] at (1.2,1.25) {axis of $\gamma$};
+\draw (-0.45,0) arc (0:31:0.45); \node at (-0.25,0.14) {$\theta$};
+\node[above] at (-1.85,0) {$s$};
+\node[above] at (1.6,-0.02) {$\ell_a-s$};
+\end{tikzpicture}
+\caption{The axis of $\gamma$ cannot cross the boundary lines $B_1,B_2$ at the ends of the lift of $a$. A small angle $\theta$ at distance $s$ from an end would force it across.}\label{fig:par}
+\end{figure}
+
+\subsection{The flow}
+
+\begin{proof}[Proof of \cref{thm:fill}]
+\phantomsection\label{nd:vbar}Put $\bar v_a=-v_a/(2\cosh(\ell_a/2))$. Then $du(\bar v_a)=-1$, no boundary curve gets longer to first order, and by \cref{lem:deriv} no closed geodesic does. If $(\gamma_1,\dots,\gamma_k)$ fills $Y$ then some $\gamma_i$ meets $a$: otherwise $a$ lies in one complementary component, which touches $\partial Y$ and so is an annulus around a boundary curve, and an arc in such an annulus with both ends on that curve is inessential. Hence, by \cref{lem:angle},
+\begin{equation}\label{eq:A2}
+d\Bigl(\sum_i\ell_{\gamma_i}\Bigr)(\bar v_a)\le-\frac1{2\cosh^2(\ell_a/2)} .
+\end{equation}
+\phantomsection\label{nd:R}Let $R=4\pi m$. If $u(Y)\le R$ take $Y'=Y$; the inequality holds since $4\pi m-u/2>0$. \phantomsection\label{nd:uzero}Let $u_0=u(Y)>R$. \phantomsection\label{nd:TR}On the set $\cT_R=\{u>R/2\}$ of $\cT(Y)$ \phantomsection\label{nd:w}define $w$ by $\sinh w=4\pi m/u$. By \cref{lem:short} the open sets $U_a=\{\ell_a<2w\}$ cover $\cT_R$, and the cover is locally finite. \phantomsection\label{nd:flow}Let $(\psi_a)$ be a smooth partition of unity subordinate to it and $\xi=\sum_a\psi_a\bar v_a$. Along a flow line of $\xi$ one has $du=-1$; every closed geodesic has non-increasing length; and $\ell_j$ decreases only where some arc with $\ell_a<2w$ ends on the $j$-th curve. \phantomsection\label{nd:arsinh}At such a point $w\le w_1=\arcsinh 2$, so \cref{lem:collar} gives $\ell_j\ge \ell_*=2\arcsinh(1/\sinh 2w_1)$. Hence $\ell_j(\tau)\ge\min(\ell_j(0),\ell_*)$.
+
+So for $0\le\tau\le u_0-R$, as long as the flow exists, it stays in \phantomsection\label{nd:K}the set $\mathcal K$ where $u\ge R$, $u\le u_0$, $\ell_j\ge\min(\ell_j(0),\ell_*)$ and $\ell_\gamma\le\ell_\gamma(Y)$ for the curves $\gamma$ of one fixed filling system. The set $\mathcal K$ is compact. On $\mathcal K$ every interior simple closed geodesic is crossed by a curve of the system, so the collar lemma bounds the systole from below. By Mumford compactness a sequence in $\mathcal K$ has, after mapping classes $\phi_n$, a convergent subsequence. The classes $\phi_n(\gamma)$ then have bounded length near the limit and take finitely many values, so after passing to a subsequence the $\phi_n$ differ by elements fixing every curve of the system, and these form a finite group. Hence the flow exists on $[0,u_0-R]$. Let $Y'$ be its end point, so $u(Y')=R$.
+
+For a filling tuple, \eqref{eq:A2} and $\sinh(\ell_a/2)<\sinh w=4\pi m/u$ on the support of $\psi_a$ give, as functions of $u$,
+\[
+\frac{d}{du}\sum_i\ell_{\gamma_i}\ge\frac{1}{2\,(1+(4\pi m/u)^2)}\ge\frac12\Bigl(1-\frac{(4\pi m)^2}{u^2}\Bigr).
+\]
+Integration from $R$ to $u_0$ gives $\sum_i\ell_{\gamma_i}(Y)-\sum_i\ell_{\gamma_i}(Y')\ge\frac{u_0-R}2-\frac{(4\pi m)^2}{2R}=\frac{u_0}2-4\pi m$.
+
+For the count, filling is a topological property, so a filling tuple of total length at most $L$ on $Y$ is a filling tuple on $Y'$ of total length at most $L'=L-u/2+4\pi m$. \Cref{fig:flow} shows the flow on pairs of pants, where it is explicit, and \cref{fig:count} the resulting count. The double of $Y'$ is closed of genus $m+1$, so by \cite[Corollary~15]{WXpgt} (from \cite[Theorem~6.6.4]{Buser}) there are at most $m\,e^{x+7}$ primitive closed geodesics of length at most $x$ on $Y'$. Sorting a tuple by the integer parts $n_i$ of its lengths, the number of tuples is at most
+\[
+(me^8)^k\sum_{n_1+\dots+n_k\le L'}e^{n_1+\dots+n_k}\le 2(me^8)^k(1+L')^{k-1}e^{L'},
+\]
+and $L'\le L+4\pi m$.
+\end{proof}
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.49\textwidth]{fig_flow.pdf}\hfill
+\includegraphics[width=0.49\textwidth]{fig_drop.pdf}
+\caption{Pairs of pants ($m=1$). Left: lengths of six filling geodesics along the flow that shortens the boundary; the dashed line has slope $\frac12$. Right: the drop of the length of a filling geodesic from $Y$ to $Y'$ for random pants, against $u/2$; all points lie above the line $u/2-4\pi$ of \cref{thm:fill}.}\label{fig:flow}
+\end{figure}
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.62\textwidth]{fig_count.pdf}
+\caption{Pairs of pants with all boundary lengths equal to $b$, $u=3b$: the number of primitive non-peripheral closed geodesics of length at most $L$, divided by $e^{L-u/2}$. The ratio stays bounded uniformly in $b$, as \cref{thm:fill} requires.}\label{fig:count}
+\end{figure}
+
+\subsection{Non-simple and intersecting geodesics}
+We use the following inputs on Weil--Petersson volumes. Let \phantomsection\label{nd:V}$V_{g,n}(x_1,\dots,x_n)$ be the volume of the moduli space of genus $g$ surfaces with boundary lengths $x_i$, $V_{g,n}=V_{g,n}(0,\dots,0)$, $V_g=V_{g,0}$, and \phantomsection\label{nd:s}$s(x)=\sinh(x/2)/(x/2)$. For fixed $n$,
+\begin{equation}\label{eq:V1}
+\Bigl(1-\frac{c_n\sum x_i^2}{g}\Bigr)\prod s(x_i)\le\frac{V_{g,n}(x)}{V_{g,n}}\le\prod s(x_i),\qquad\frac{V_{g-1,n+2}}{V_{g,n}}=1+O_n(1/g),
+\end{equation}
+the upper bound holding for all $g,n$; for these see \cite[Lemma~20]{NWX} and \cite[Proposition~3.1]{MP}, which build on \cite{Mir13}. The sum of $\prod_iV_{g_i,n_i}$ over all splittings of the complement of a subsurface with $\abs\chi=k$ fixed is at most $C_kV_g/g^k$ \cite[Lemmas~21 and~23]{NWX}, \cite[Lemma~17 and Proposition~19]{WXgap}. Finally,
+\begin{equation}\label{eq:V2}
+\sum_{g_1+g_2=g}V_{g_1,1}V_{g_2,1}\le C\,\frac{V_g}{g},\qquad\sum_{g_1+g_2=g-1,\ g_i\ge1}V_{g_1,2}V_{g_2,2}\le C\,\frac{V_g}{g^2}.
+\end{equation}
+
+\phantomsection\label{nd:Nk}Let $N_1(L)$ be the number of non-simple primitive closed geodesics of $X_g$ of length at most $L$, and $N_2(L)$ the number of ordered pairs of distinct simple closed geodesics that intersect, of total length at most $L$.
+
+\begin{lemma}\label{lem:nonsimple}
+Fix $K\ge1$. There are $C,c$ such that for $g$ large, $k=1,2$ and $1\le L\le K\log g$,
+\[
+\E N_k(L)\le C\,\frac{L^ce^L}{g}+\frac{C}{g^2}.
+\]
+\end{lemma}
+
+\begin{proof}
+The union of the curves is connected and fills a connected subsurface $Y$ with geodesic boundary (two boundary curves of $Y$ may be the same curve of $X_g$), with total boundary length $\ell(\partial Y)\le 2L$ and area at most $4L$ \cite[Proposition~7]{WXgap} for one curve, \cite[Proposition~3.1]{HWX} for two. So $m=\abs{\chi(Y)}$ lies in $[1,2L/\pi]$, $Y$ is not the whole surface, and the curves form a filling $k$-tuple of $Y$. Fix an integer $m_0\ge 6K+5$.
+
+For $m<m_0$, \cref{thm:fill} bounds the expectation by $C(1+L)^{k-1}$ times $\E\sum_Ye^{L-\ell(\partial Y)/2}$, the sum over such $Y$ with $\ell(\partial Y)\le2L$. Let $Y$ have genus $h$ and $b$ boundary circles, $n_0$ pairs of which are glued to each other along curves of lengths $x_j$, the others, of lengths $y_j$, bounding components $(g_i,n_i)$ of the complement. Then $\ell(\partial Y)=2\abs x+\abs y$, and Mirzakhani's integration formula \cite{Mir07} bounds the expectation for this type by
+\[
+\frac1{V_g}\int_{2\abs x+\abs y\le 2L}e^{L-\abs x-\abs y/2}\,V_{h,b}(x,x,y)\prod_iV_{g_i,n_i}(y)\prod x\prod y\,dx\,dy.
+\]
+Here $V_{h,b}$ is a polynomial, at most $C(1+L)^{c}$; $V_{g_i,n_i}(y)\le V_{g_i,n_i}\prod s(y)$; and $y\,s(y)\le e^{y/2}$. The exponential factors are thus at most $e^{L-\abs x}\le e^L$, there are finitely many types $(h,b,n_0,n_i)$, and the volumes sum to $C_mV_g/g^m$. The expectation is at most $CL^ce^Lg^{-m}$.
+
+For $m\ge m_0$, by Buser's bound \cite[Theorem~6.6.4]{Buser} the number of $k$-tuples of geodesics of length at most $L$ in $X_g$ is at most $Cg^ke^{kL}$. \phantomsection\label{nd:Lone}Put $L_1=K\log g\ge L$. Since $\ell(\partial Y)\le 2L_1$ we have $1\le e^{L_1/2}e^{-\ell(\partial Y)/4}$, and \cite[Proposition~33]{WXgap} gives $\E\#\{Y:\abs{\chi}\ge m_0,\ \ell(\partial Y)\le2L_1,\ \mathrm{area}\le4L_1\}\le CL_1e^{4L_1}g^{-m_0}$. Each tuple determines its $Y$, so the mean number of tuples in this case is at most $Cg^ke^{kL_1}\cdot L_1e^{4L_1}g^{-m_0}\le CL_1g^{2+6K-m_0}\le C/g^2$.
+\end{proof}

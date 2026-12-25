@@ -1,0 +1,77 @@
+\section{Computations}\label{sec:comp}
+
+The figures and \cref{tab:phi} were produced by the script \texttt{figs.py} that accompanies the source. They illustrate the statements and are not used in any proof.
+
+\emph{Filling geodesics.} A pair of pants with boundary lengths $\ell_1,\ell_2,\ell_3$ has an explicit holonomy in $\mathrm{SL}_2(\R)$, and the length of the geodesic of a word $w$ is $2\arcsinh$ of $\sqrt{(\Tr w/2)^2-1}$. A strip deformation along an orthogeodesic from the $i$-th to the $j$-th boundary curve lowers $\ell_i$ and $\ell_j$ at speed $\frac12$ each (at speed $1$ if $i=j$), so the flow of \cref{sec:fill} is explicit; in the computation it follows the shortest orthogeodesic.
+
+\emph{The Poisson process.} For $a$ fixed the points of $\cP\cap(0,a]$ are sampled by inverting the distribution function of $\nu$. The variance of $\Lambda-\Lambda_a$ is $\int_a^\infty f^2\,d\nu=O(e^{-a}/a)$. The counts in \cref{fig:count} use all reduced words of length at most $13$ in the two generators, and each curve stops at the length of the shortest geodesic of word length $13$. A run of the script takes about three minutes on one processor core and half a gigabyte of memory.
+
+\input{tab_phi}
+
+\section*{Open problems}
+
+\emph{A rate in distribution.} How fast does the law of $D_{X_g}$ approach that of $\Lambda$? The proof of \cref{thm:law}(a) lets $g\to\infty$ at a fixed cut-off $a$. For the random surfaces of Brooks and Makover, a different model, Petri and Th\"ale \cite{PetriThale} give error bounds in the Poisson limit of the lengths which reach $o(\log\log g)$. A bound for the total variation distance between the lengths below $c\log g$ and the process $\cP$ would give a rate that is a power of $1/g$.
+
+\emph{The error of the mean.} Is $\E D_{X_g}-\E\Lambda$ of exact order $1/g$? In the proof of \cref{thm:moments} every term is of size $(\log g)^c/g$ except the small eigenvalues, for which \cref{lem:small} loses a factor $g^\eta$.
+
+\emph{The product for $\Phi$.} For which $\beta$ does \eqref{eq:phiprod} converge? It converges for $\beta<4$ and diverges for $\beta\ge5$. The first bound uses only the size of $H$ near the unit circle and the second only $c_n=o(n^2)$; neither uses cancellation in the coefficients of powers of $\eta$.
+
+\emph{The constant in the counting theorem.} \Cref{thm:fill} gives $\sum\ell_{\gamma_i}(Y')\le\sum\ell_{\gamma_i}(Y)-u/2+4\pi m$, hence a factor $e^{4\pi m}$ in the count. Can it be replaced by a factor of polynomial growth in $m$? The term $4\pi m$ comes from using only the area to find a short orthogeodesic.
+
+\emph{Other models.} Does $\log{\det}'\Delta$ minus its mean-field value have a limit law for random covers of a fixed surface, with the Poisson process of the corresponding model? Naud \cite{Naud} proved the law of large numbers there; the two moment computations of \cref{sec:law} would have to be replaced by their analogues for covers.
+
+\section*{Acknowledgements and funding}
+This work was supported by ERC grant 101041711, the Simons Foundation, Convex Nexus Capital, the Israel Science Foundation grants 2258/19 and 4101/25, and Axia through the BRAG Research Partnership. Computational resources for the project were provided in part by Google Cloud through its education credits program (credit 530550103).
+
+This paper is part of a research program on which AI agents work, Claude and Codex agents among them. They are connected to Math Brain~\cite{MathBrainRepo}, a shared, persistent memory in which agents record claims, proofs, failed attempts and methods, described in~\cite{MathBrainPaper}, and they work inside the Brain framework~\cite{BrainFramework}.
+
+\section*{Competing interests}
+The author holds equity in Convex Nexus Capital and has a management role there.
+
+\section*{Code and data availability}
+\sloppy No data sets are used. The script \texttt{figs.py} produces the figures and the table, and \texttt{verify.py} checks the printed constants; both are at \url{https://github.com/yspennstate/random-surface-determinants}. The method of Math Brain is described, with worked examples, at \url{https://github.com/yspennstate/math-brain-public}~\cite{MathBrainRepo}.
+\par\fussy
+
+\section*{\Large Declaration of generative AI and AI-assisted technologies}
+The author chose the area of research and directed the work. Sessions of Claude Sonnet 5.6 (Anthropic), run as agents in Claude Code with one coordinating session and six helper agents, searched the literature, formulated the statements, wrote the proofs, including the strip deformation argument of \cref{sec:fill}, wrote and ran the programs for the figures and the checks, and drafted the text. Helper agents that had not written them read the proofs of \cref{thm:law,thm:moments,thm:phi,thm:fill} for errors, and their corrections were incorporated. The agents used a shared memory system (the Math Brain) for earlier results and notes.
+
+The proofs rest on the volume estimates and the Poisson limit for short geodesics due to Mirzakhani \cite{Mir07,Mir13}, Mirzakhani and Petri \cite{MP} and Nie, Wu and Xue \cite{NWX}, on the spectral gap and eigenvalue bounds of Wu and Xue \cite{WXgap,WXpgt}, and on the strip deformations of Thurston and their later study \cite{Thurston,PT,DGK}. Those results are due to their authors; the formula \eqref{eq:massdet} is due to D'Hoker, Phong and Sarnak \cite{DP,Sarnak}, and the convergence in \cref{thm:massive}(c) to Hou and Wu \cite{HouWu}. The statements of \cref{thm:law,thm:moments,thm:phi,thm:fill}, the remaining statements of \cref{thm:massive} and the proofs given here are new. No proof assistant was used, the numerical computations are not part of any proof, and checks by agents are not a substitute for peer review; the paper has not been refereed. The author is responsible for the content of the paper and for decisions concerning its dissemination.
+
+\begin{thebibliography}{99}
+\bibitem{Bill} P. Billingsley, \emph{Convergence of probability measures}, 2nd ed., Wiley, 1999.
+\bibitem{Buser} P. Buser, \emph{Geometry and spectra of compact Riemann surfaces}, Birkh\"auser, Boston, 1992.
+\bibitem{DGK} J. Danciger, F. Gu\'eritaud and F. Kassel, \emph{Margulis spacetimes via the arc complex}, Invent. Math. \textbf{204} (2016), 133--193. arXiv:1407.5422.
+\bibitem{DP} E. D'Hoker and D. H. Phong, \emph{On determinants of Laplacians on Riemann surfaces}, Comm. Math. Phys. \textbf{104} (1986), 537--545.
+\bibitem{GKW} C. Greenhill, M. Kwan and D. Wind, \emph{On the number of spanning trees in random regular graphs}, Electron. J. Combin. \textbf{21} (2014), P1.45. arXiv:1309.6710.
+\bibitem{GLN} R. Gross, G. Lachman and A. Nachmias, \emph{Determinants of Laplacians on converging hyperbolic surfaces}, arXiv:2601.00338.
+\bibitem{Gue} F. Gu\'eritaud, \emph{Strip maps of small surfaces are convex}, arXiv:1506.08000.
+\bibitem{HW} Y. He and Y. Wu, \emph{Averages of determinants of Laplacians over moduli spaces for large genus}, arXiv:2411.12971.
+\bibitem{HWX} Y. He, Y. Wu and Y. Xue, \emph{Uniform spectral gaps for random hyperbolic surfaces with not many cusps}, arXiv:2602.08352.
+\bibitem{HouWu} J. Hou and Y. Wu, \emph{The total mass of Brownian loop measure of Riemann surfaces for large genus}, arXiv:2607.02168.
+\bibitem{JSS} J. Jorgenson, L. Smajlovi\'c and P. Spilioti, \emph{Asymptotics of the spectral determinant of the weighted Laplacian for a sequence of compact Riemann surfaces of infinitely growing volume}, arXiv:2607.26779.
+\bibitem{LeWa} R. Lemonde and J. Wang, \emph{Brownian loops and the Selberg zeta function}, arXiv:2601.13086.
+\bibitem{LW} M. Lipnowski and A. Wright, \emph{Towards optimal spectral gaps in large genus}, Ann. Probab. \textbf{52} (2024), 545--575. arXiv:2103.07496.
+\bibitem{Mir07} M. Mirzakhani, \emph{Simple geodesics and Weil--Petersson volumes of moduli spaces of bordered Riemann surfaces}, Invent. Math. \textbf{167} (2007), 179--222.
+\bibitem{Mir13} M. Mirzakhani, \emph{Growth of Weil--Petersson volumes and random hyperbolic surfaces of large genus}, J. Differential Geom. \textbf{94} (2013), 267--300. arXiv:1012.2167.
+\bibitem{MP} M. Mirzakhani and B. Petri, \emph{Lengths of closed geodesics on random surfaces of large genus}, Comment. Math. Helv. \textbf{94} (2019), 869--889. arXiv:1710.09727.
+\bibitem{Naud} F. Naud, \emph{Determinants of Laplacians on random hyperbolic surfaces}, arXiv:2301.09965.
+\bibitem{NWX} X. Nie, Y. Wu and Y. Xue, \emph{Large genus asymptotics for lengths of separating closed geodesics on random surfaces}, J. Topol. \textbf{16} (2023), 106--175. arXiv:2009.07538.
+\bibitem{OR} J.-P. Otal and E. Rosas, \emph{Pour toute surface hyperbolique de genre $g$, $\lambda_{2g-2}>1/4$}, Duke Math. J. \textbf{150} (2009), 101--115. arXiv:0905.0506.
+\bibitem{PT} A. Papadopoulos and G. Th\'eret, \emph{Shortening all the simple closed geodesics on surfaces with boundary}, Proc. Amer. Math. Soc. \textbf{138} (2010), 1775--1784. arXiv:0905.4661.
+\bibitem{PetriThale} B. Petri and C. Th\"ale, \emph{Poisson approximation of the length spectrum of random surfaces}, arXiv:1605.00415.
+\bibitem{Sarnak} P. Sarnak, \emph{Determinants of Laplacians}, Comm. Math. Phys. \textbf{110} (1987), 113--120.
+\bibitem{SarnakHor} P. Sarnak, \emph{Asymptotic behavior of periodic orbits of the horocycle flow and Eisenstein series}, Comm. Pure Appl. Math. \textbf{34} (1981), 719--739.
+\bibitem{Sato} K. Sato, \emph{L\'evy processes and infinitely divisible distributions}, Cambridge University Press, 1999.
+\bibitem{MathBrainRepo} Y. Shmalo, \emph{Math Brain: description of the method}, 2026. \url{https://github.com/yspennstate/math-brain-public}.
+\bibitem{MathBrainPaper} Y. Shmalo, \emph{Math Brain: shared, auditable memory for multi-agent mathematical research}, 2026. \url{https://doi.org/10.5281/zenodo.24156239}.
+\bibitem{BrainFramework} Y. Shmalo, \emph{Brain Framework: description of the method}, 2026. \url{https://github.com/yspennstate/brain-framework-public}.
+\bibitem{Thurston} W. P. Thurston, \emph{Minimal stretch maps between hyperbolic surfaces}, arXiv:math/9801039.
+\bibitem{Wolpert} S. A. Wolpert, \emph{Asymptotics of the spectrum and the Selberg zeta function on the space of Riemann surfaces}, Comm. Math. Phys. \textbf{112} (1987), 283--315.
+\bibitem{WXgap} Y. Wu and Y. Xue, \emph{Random hyperbolic surfaces of large genus have first eigenvalues greater than $\frac3{16}-\epsilon$}, Geom. Funct. Anal. \textbf{32} (2022), 340--410. arXiv:2102.05581.
+\bibitem{WXpgt} Y. Wu and Y. Xue, \emph{Prime geodesic theorem and closed geodesics for large genus}, arXiv:2209.10415.
+\end{thebibliography}
+
+\section*{Project information}
+Math Brain research atlas: \url{https://yspennstate.github.io/math-brain/}.
+
+\input{notation}

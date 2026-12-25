@@ -1,0 +1,182 @@
+\documentclass[11pt,reqno]{amsart}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,microtype}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage[margin=1.15in]{geometry}
+\usepackage{graphicx,tikz}
+\usetikzlibrary{arrows.meta,calc,decorations.pathreplacing}
+\usepackage{longtable,booktabs,array}
+\usepackage[hypertexnames=false,hidelinks]{hyperref}
+\usepackage[capitalise]{cleveref}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\numberwithin{equation}{section}
+
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\PP}{\mathbb{P}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\HH}{\mathbb{H}}
+\newcommand{\cP}{\mathcal{P}}
+\newcommand{\cT}{\mathcal{T}}
+\newcommand{\abs}[1]{\lvert #1\rvert}
+\newcommand{\norm}[1]{\lVert #1\rVert}
+\DeclareMathOperator{\Tr}{Tr}
+\DeclareMathOperator{\Var}{Var}
+\DeclareMathOperator{\sys}{sys}
+\DeclareMathOperator{\arcsinh}{arsinh}
+
+\title{Determinants of Laplacians on Weil--Petersson random surfaces}
+\author{Yitzchak Shmalo}
+\thanks{Einstein Institute of Mathematics and the Rachel and Selim Benin School of Computer Science and Engineering, The Hebrew University of Jerusalem, Jerusalem, Israel. Work done while in research partnership with Axia (BRAG Research Partnership).}
+\subjclass[2020]{58J52, 32G15, 60G55, 57K20}
+\keywords{Determinant of the Laplacian, Weil--Petersson volume, random hyperbolic surface, Selberg zeta function, filling geodesics, strip deformation}
+
+\setlength{\emergencystretch}{1.5em}
+
+\begin{document}
+\pagestyle{plain}
+
+\begin{abstract}
+Let $X_g$ be a Weil--Petersson random closed hyperbolic surface of genus $g$. Naud proved that $\log{\det}'\Delta_{X_g}$ divided by the area tends to a constant $E$. We prove that $\log{\det}'\Delta_{X_g}-4\pi(g-1)E$ converges in distribution, without normalisation, to an explicit functional of the Poisson process of short geodesics, and that all positive moments of ${\det}'\Delta_{X_g}e^{-4\pi(g-1)E}$ converge to computable constants. The mean absolute error $\E\abs{\log{\det}'\Delta_{X_g}/4\pi(g-1)-E}$ has exact order $1/g$, which answers a question of He and Wu. For the massive determinants $\det(\Delta_{X_g}+s(s-1))$, $s>1$, we obtain the limit law, all non-negative moments and the limit of the mean in closed form. A tool is a sharp form of a counting theorem of Wu and Xue: on a surface with geodesic boundary of length $u$ there are $O\bigl((1+L)^{k-1}e^{L-u/2}\bigr)$ filling $k$-tuples of closed geodesics of total length at most $L$.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}\label{sec:intro}
+
+\subsection{The question}
+\phantomsection\label{nd:X}Let $X$ be a closed hyperbolic surface of genus $g\ge2$, with \phantomsection\label{nd:A}area $A=4\pi(g-1)$, and let \phantomsection\label{nd:lambda}$\lambda_j$, $0=\lambda_0<\lambda_1\le\lambda_2\le\dots$, be the eigenvalues of its Laplacian $\Delta_X$. \phantomsection\label{nd:det}The determinant $\det'\Delta_X$ is defined from the zeta function $\sum_{j\ge1}\lambda_j^{-s}$ by analytic continuation. It is the partition function of a free massless scalar field on $X$, and it is the value of the Selberg zeta function \phantomsection\label{nd:Z}$Z_X$ that survives at $s=1$ \cite{DP,Sarnak}: with
+\begin{equation}\label{eq:E}
+E=\frac{4\zeta_{\mathrm R}'(-1)-\tfrac12+\log 2\pi}{4\pi}=0.0538097\dots,
+\end{equation}
+\phantomsection\label{nd:zetaR}where $\zeta_{\mathrm R}$ is the Riemann zeta function, one has
+\begin{equation}\label{eq:D}
+D_X:=\log{\det}'\Delta_X-AE=\log Z_X'(1).
+\end{equation}
+\phantomsection\label{nd:Xg}Let $X_g$ be random for the normalised Weil--Petersson measure on the moduli space of genus $g$, with expectation $\E$, probability $\PP$ and variance $\Var$. Naud \cite{Naud} proved that $\log{\det}'\Delta_{X_g}/A\to E$ in probability, He and Wu \cite{HW} proved $\E\abs{\log{\det}'\Delta_{X_g}/A-E}=O(g^{-\delta})$ for some $\delta\in(0,1)$ and asked for the optimal $\delta$, and Gross, Lachman and Nachmias \cite{GLN} proved the law of large numbers for surfaces converging locally to the hyperbolic plane. Jorgenson, Smajlovi\'c and Spilioti \cite{JSS} treat weighted Laplacians. We prove that $D_{X_g}$ itself has a limit law. For random cubic graphs, the number of spanning trees, which is a determinant of the graph Laplacian, has a limit law given by the short cycles \cite{GKW}.
+
+\subsection{Results}
+\phantomsection\label{nd:P}Mirzakhani and Petri \cite{MP} showed that the lengths of the primitive closed geodesics of $X_g$ converge to a Poisson process $\cP$ on $(0,\infty)$ with intensity
+\begin{equation}\label{eq:nu}
+\nu(d\ell)=\frac{\cosh\ell-1}{\ell}\,d\ell .
+\end{equation}
+For $\ell>0$ \phantomsection\label{nd:f}let $f(\ell)=-2\sum_{m\ge1}\log(1-e^{-m\ell})>0$, \phantomsection\label{nd:gam}let $\gamma_0$ be Euler's constant, and put
+\begin{equation}\label{eq:La}
+\Lambda_a=\gamma_0+\log a-\sum_{\ell\in\cP,\ \ell\le a}f(\ell).
+\end{equation}
+
+\begin{theorem}\label{thm:law}
+\begin{enumerate}
+\item[(a)] \phantomsection\label{nd:Lam}The limit $\Lambda=\lim_{a\to\infty}\Lambda_a$ exists almost surely, and $D_{X_g}\to\Lambda$ in distribution.
+\item[(b)] For every $\beta>0$ \phantomsection\label{nd:Phi}the number $\Phi(\beta)=\E e^{\beta\Lambda}$ is finite and $\E e^{\beta D_{X_g}}\to\Phi(\beta)$, that is,
+\[
+\E\bigl({\det}'\Delta_{X_g}\bigr)^{\beta}=e^{\beta AE}\bigl(\Phi(\beta)+o(1)\bigr).
+\]
+\item[(c)] Every closed hyperbolic surface of genus $g\ge2$ satisfies $D_X\le\gamma_0+\log(4\log g)+\frac1{4\log^2g}$.
+\end{enumerate}
+\end{theorem}
+
+\begin{theorem}\label{thm:moments}
+For every $b<2$ one has $\sup_{g\ge2}\E\abs{D_{X_g}}^b<\infty$, hence $\E\abs{D_{X_g}}^b\to\E\abs\Lambda^b$ and $\E D_{X_g}\to\E\Lambda$. Moreover
+\begin{equation}\label{eq:mean}
+\E\Lambda=\sum_{m\ge2}\frac1m\log\Bigl(\frac m\pi\sin\frac\pi m\Bigr)=-0.355814\dots,
+\end{equation}
+\phantomsection\label{nd:etasmall}and for every $\eta>0$,
+\[
+\E D_{X_g}=\E\Lambda+O_\eta\bigl(g^{-1+\eta}\bigr).
+\]
+\end{theorem}
+
+The moments of order $b\ge2$ of $\log{\det}'\Delta_{X_g}$ are infinite for every $g$ \cite[Theorem~2]{HW}, so the range of $b$ is complete. \Cref{thm:law,thm:moments} give $\E\abs{D_{X_g}/A}=(\E\abs\Lambda+o(1))/(4\pi g)$, so the optimal exponent in \cite[Theorem~1]{HW} is $\delta=1$.
+
+The constant $\Phi(\beta)$ can be computed.
+
+\begin{theorem}\label{thm:phi}
+Let $\beta>0$, $H(x)=\prod_{m\ge1}(1-x^m)^{2\beta}=\sum_{n\ge0}c_nx^n$. Then
+\begin{equation}\label{eq:phiint}
+\Phi(\beta)=2^\beta\exp\int_0^\infty\bigl(H(e^{-\ell})-1+2\beta e^{-\ell}\bigr)\,\nu(d\ell),
+\end{equation}
+and, for $\beta<4$,
+\begin{equation}\label{eq:phiprod}
+\Phi(\beta)=2^\beta\prod_{n\ge2}\Bigl(1-\frac1{n^2}\Bigr)^{-c_n/2},
+\end{equation}
+the product converging absolutely for $\beta<3$ and in the natural order for $3\le\beta<4$. It diverges for $\beta\ge5$.
+\end{theorem}
+
+For instance $\Phi(1/2)=\sqrt2\prod_{k\ne0,1}(1-p_k^{-2})^{-(-1)^k/2}=1.25737\dots$, the product running over the pentagonal numbers $p_k=k(3k-1)/2$ with $k\in\mathbb Z$, and $\Phi(1)=2.00779\dots$, $\Phi(3/2)=3.54430\dots$.
+
+With a mass the statement is simpler. \phantomsection\label{nd:spar}For $s>1$ the determinant $\det(\Delta_X+s(s-1))$, taken over all eigenvalues including $\lambda_0=0$, is the partition function of a free scalar field of mass squared $s(s-1)$. By \cite{DP,Sarnak},
+\begin{equation}\label{eq:massdet}
+\log\det\bigl(\Delta_X+s(s-1)\bigr)=AE(s)+\log Z_X(s),
+\end{equation}
+\phantomsection\label{nd:Barnes}where, with $\mathsf G$ the Barnes function,
+\begin{equation}\label{eq:Es}
+E(s)=\frac{2\zeta_{\mathrm R}'(-1)-\frac14+(s-\frac12)\log2\pi-s(s-1)-2\log\mathsf G(s)-\log\Gamma(s)}{2\pi},
+\end{equation}
+so that $E(1)=E$. \phantomsection\label{nd:fs}For $\ell>0$ let $f_s(\ell)=-2\sum_{k\ge0}\log(1-e^{-(s+k)\ell})$, so that $f_1=f$, \phantomsection\label{nd:Lams}and put $\Lambda^{(s)}=-\sum_{\ell\in\cP}f_s(\ell)$.
+
+\begin{theorem}\label{thm:massive}
+Let $s>1$.
+\begin{enumerate}
+\item[(a)] The sum $\Lambda^{(s)}$ converges almost surely, and $\log\det(\Delta_{X_g}+s(s-1))-AE(s)\to\Lambda^{(s)}$ in distribution.
+\item[(b)] For every $\beta\ge0$,
+\[
+\E\det\bigl(\Delta_{X_g}+s(s-1)\bigr)^\beta=e^{\beta AE(s)}\bigl(\E e^{\beta\Lambda^{(s)}}+o(1)\bigr),\qquad\E e^{\beta\Lambda^{(s)}}=\exp\int_0^\infty\bigl(e^{-\beta f_s}-1\bigr)\,d\nu .
+\]
+For $\beta<0$ the left side is infinite for every $g\ge2$.
+\item[(c)] $\E\log Z_{X_g}(s)\to\E\Lambda^{(s)}$, \phantomsection\label{nd:zetaH}and, with $\zeta_{\mathrm H}$ the Hurwitz zeta function,
+\begin{equation}\label{eq:massmean}
+\E\Lambda^{(s)}=\sum_{n\ge1}\frac1n\log\frac{\Gamma(s)^2}{\Gamma(s-\frac1n)\,\Gamma(s+\frac1n)}=-\sum_{j\ge1}\frac{\zeta_{\mathrm R}(2j+1)\,\zeta_{\mathrm H}(2j,s)}{j}.
+\end{equation}
+\end{enumerate}
+\end{theorem}
+
+As $s\to1$ one has $\E\Lambda^{(s)}-\log(s(s-1))\to\E\Lambda$, which is \eqref{eq:mean}. The quantity $-\log Z_X(s)$ is the total mass of the Brownian loop measure on $X$ with killing rate $s(s-1)$ \cite{LeWa}, and Hou and Wu \cite[Theorem~1.1]{HouWu} proved that its mean converges, so the convergence in (c) is theirs. The closed expression given there differs from minus the right side of \eqref{eq:massmean}: its three series are printed with the signs opposite to those obtained in its own derivation, and in that derivation the function summed over the geodesics has $e^{(1-s)x}$ where the $m$-th iterate of a geodesic carries $e^{m(1-s)x}$. At $s=3/2$ the expression is about $-0.189$ as printed and $1.365$ with the signs restored, whereas the mean of $-\log Z_{X_g}(s)$ tends to $1.292$.
+
+The counting input is the following. A tuple of closed geodesics \emph{fills} a compact surface $Y$ with geodesic boundary if every component of the complement of their union is a disc or an annulus around a boundary curve.
+
+\begin{theorem}\label{thm:fill}
+Let $Y$ be a compact connected hyperbolic surface with non-empty geodesic boundary of total length $u$, and let $m=\abs{\chi(Y)}$. There is a hyperbolic surface $Y'$ of the same topological type, depending only on $Y$, on which no closed geodesic is longer than on $Y$ and on which every filling tuple $(\gamma_1,\dots,\gamma_k)$ satisfies
+\[
+\sum_i\ell_{\gamma_i}(Y')\le\sum_i\ell_{\gamma_i}(Y)-\frac u2+4\pi m .
+\]
+Consequently, for $k\ge1$ and $L>0$ the number of filling $k$-tuples of primitive closed geodesics of total length at most $L$ is at most $C(k,m)(1+L)^{k-1}e^{L-u/2}$.
+\end{theorem}
+
+The bound with $e^{L-(1-\varepsilon)u/2}$ is due to Wu and Xue, for $k=1$ in \cite[Theorem~4]{WXgap} and for general $k$ in \cite[Theorem~18]{WXpgt}, and is one of the main tools in the study of spectral gaps in large genus \cite{WXgap,LW}. He, Wu and Xue \cite{HWX} use it, and show that lowering boundary lengths can be done without lengthening any curve.
+
+\subsection{Idea of the proofs}
+The Selberg trace formula writes $D_X$ through the heat trace as a sum over closed geodesics of a smooth cut-off of $f$ at length of order $\log g$, plus a contribution of the small eigenvalues. Short geodesics give $\Lambda_a$. For the lengths between $a$ and order $\log g$ one needs only a first and a second moment: almost all such geodesics are simple and two of them are nearly independent, so their total weight concentrates. The second moment counts pairs of intersecting geodesics, and this is where \cref{thm:fill} enters. For the moments of $D_{X_g}$ one has to control the events on which the surface has a very short geodesic or a very small eigenvalue; the estimate of Wu and Xue on the number of small eigenvalues, used in expectation, is exactly strong enough. With a mass, $\log Z_X(s)$ is a convergent sum over closed geodesics, and first moments suffice.
+
+In a model of gravity where surfaces are weighted by the Weil--Petersson measure, $({\det}'\Delta)^{-c/2}$ is, up to powers of the area, the partition function of $c$ free scalar fields. \Cref{thm:law}(b) with $\beta=-c/2$ gives its large genus behaviour for every $c<0$ and \cref{thm:phi} evaluates the constant. For $c>0$ the integral is infinite in every genus, because of pinching geodesics \cite{Wolpert}. \Cref{thm:massive} says the same for massive fields.
+
+The sections depend on one another as follows.
+\begin{center}
+\small
+\begin{tabular}{@{}lll@{}}
+\toprule
+Section & proves & uses\\
+\midrule
+\ref{sec:fill} & \cref{thm:fill}; \cref{lem:nonsimple} & strip deformations, volume bounds\\
+\ref{sec:heat} & the formula \eqref{eq:repr} & trace formula\\
+\ref{sec:law} & \cref{thm:law} & \cref{lem:nonsimple}, the Poisson limit of \cite{MP}\\
+\ref{sec:moments} & \cref{thm:moments} & \cref{sec:law}, the eigenvalue bounds of \cite{WXgap}\\
+\ref{sec:phi} & \cref{thm:phi}, \eqref{eq:mean} & Campbell's formula, Dedekind's $\eta$\\
+\ref{sec:massive} & \cref{thm:massive} & \cref{lem:nonsimple}, the Poisson limit of \cite{MP}\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\input{sec_filling}
+\input{sec_limit}
+\input{sec_moments}
+\input{sec_phi}
+\input{sec_massive}
+\input{back}
+\end{document}

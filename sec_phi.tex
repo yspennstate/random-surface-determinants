@@ -1,0 +1,56 @@
+\section{The moment generating function}\label{sec:phi}
+
+\phantomsection\label{nd:wn}Let $w_n=\int_0^\infty e^{-n\ell}\,\nu(d\ell)$. Frullani's integral gives $w_n=\frac12\log\frac{n^2}{n^2-1}$ for $n\ge2$, and
+\begin{equation}\label{eq:w1}
+\int_0^ae^{-\ell}\,\nu(d\ell)=\int_0^a\frac{(1-e^{-\ell})^2}{2\ell}\,d\ell=\frac{\gamma_0+\log a-\log2}2+o(1)\qquad(a\to\infty).
+\end{equation}
+
+\begin{proof}[Proof of \cref{thm:phi}]
+By Campbell's formula $\E e^{\beta\Lambda_a}=e^{\beta\gamma_0}a^\beta\exp\int_0^a(e^{-\beta f}-1)\,d\nu$, and $e^{-\beta f(\ell)}=H(e^{-\ell})$. The variables $e^{\beta\Lambda_a}$ are uniformly integrable, having independent increments with bounded exponential moments, so $\Phi(\beta)$ is the limit as $a\to\infty$. \phantomsection\label{nd:G}Put $G(x)=H(x)-1+2\beta x$, which is $O(x^2)$ on $[0,1)$ because $0\le H\le1$ and $H$ is analytic at $0$. Adding and subtracting $2\beta e^{-\ell}$ and using \eqref{eq:w1}, the terms $\gamma_0$ and $\log a$ cancel and \eqref{eq:phiint} follows, the integral converging absolutely.
+
+For \phantomsection\label{nd:r}$r<1$ the power series may be integrated term by term, $\int G(re^{-\ell})\,\nu(d\ell)=\sum_{n\ge2}c_nr^nw_n$, and $\abs{G(rx)}\le Cx^2$ uniformly in $r<1$. Dominated convergence gives
+\begin{equation}\label{eq:abel}
+\Phi(\beta)=2^\beta\lim_{r\to1^-}\prod_{n\ge2}\Bigl(1-\frac1{n^2}\Bigr)^{-c_nr^n/2}.
+\end{equation}
+
+Dedekind's \phantomsection\label{nd:eta}eta function satisfies $y^{1/4}\abs{\eta(x+iy)}\le C$, hence $\abs{H}\le C(1-r)^{-\beta/2}$ on $\abs x=r$. By Parseval with $r=1-1/n_0$ this gives $\sum_{n\le n_0}\abs{c_n}^2\le Cn_0^\beta$, and by the Cauchy--Schwarz inequality the block $n_0<n\le2n_0$ of $\sum\abs{c_n}w_n$ is $O(n_0^{(\beta-3)/2})$. So the product \eqref{eq:phiprod} converges absolutely for $\beta<3$. Next, $S_N=\sum_{n\le N}c_n$ is the mean over the circle of radius $1-1/N$ of $H$ against a kernel of $L^1$ norm $O(\log N)$, so $S_N=O(N^{\beta/2}\log N)$. Summation by parts with $w_n=O(n^{-2})$ and $w_n-w_{n+1}=O(n^{-3})$ gives convergence for $\beta<4$, and Abel's theorem with \eqref{eq:abel} identifies the value.
+
+For the divergence, $F=(y^{1/4}\abs\eta)^{4\beta}$ is a bounded continuous function on the modular surface, and with $r=e^{-2\pi y}$,
+\[
+\int_0^1\Bigl\lvert\prod_m\bigl(1-(re^{2\pi ix})^m\bigr)\Bigr\rvert^{4\beta}dx=r^{-\beta/6}y^{-\beta}\int_0^1F(x+iy)\,dx .
+\]
+Long closed horocycles equidistribute \cite{SarnakHor}, so the last integral tends to the positive average of $F$. Hence $\sum\abs{c_n}^2r^{2n}\ge c(1-r)^{-\beta}$. If the product converged then $c_nw_n\to0$, so $c_n=o(n^2)$ and $\sum\abs{c_n}^2r^{2n}=o((1-r)^{-5})$, which is impossible for $\beta\ge5$.
+\end{proof}
+
+\pagebreak[4]
+\begin{proposition}\label{prop:M}
+Let $\Phi_M(\beta)=2^\beta\prod_{n\ge2}(1-n^{-2})^{-c^{(M)}_n/2}$, where $c^{(M)}_n$ are the coefficients of $\prod_{m\le M}(1-x^m)^{2\beta}$. Each product converges absolutely and $\Phi_M(\beta)$ decreases to $\Phi(\beta)$.
+\end{proposition}
+
+\begin{proof}
+For $\beta>0$ the coefficients of $(1-x^m)^{2\beta}$ are absolutely summable, hence so are those of a finite product $H_M$ of such factors, and $\int(H_M(e^{-\ell})-1+2\beta e^{-\ell})\,d\nu$ may be computed term by term. $H_M$ decreases to $H$ pointwise on $[0,1)$, and monotone convergence applies.
+\end{proof}
+
+\begin{proof}[Proof of \eqref{eq:mean}]
+$\E\Lambda=\gamma_0+\lim_a(\log a-\int_0^af\,d\nu)$ and $f(\ell)=2\sum_{n\ge1}\frac{\sigma(n)}ne^{-n\ell}$, \phantomsection\label{nd:sigma}$\sigma(n)$ the sum of the divisors of $n$. By \eqref{eq:w1},
+\[
+\E\Lambda=\log2-\sum_{n\ge2}\frac{\sigma(n)}n\log\frac{n^2}{n^2-1}.
+\]
+Since $\sigma(n)/n=\sum_{m\mid n}1/m$, with $n=mj$ this is $\log2-\sum_{(m,j)\ne(1,1)}\frac1m\log\frac{(mj)^2}{(mj)^2-1}$. The terms with $m=1$ add up to $\log2$, and for $m\ge2$ Euler's product gives $\prod_{j\ge1}(1-1/(mj)^2)=\sin(\pi/m)/(\pi/m)$.
+\end{proof}
+
+\Cref{fig:phi} compares the integral \eqref{eq:phiint} with a simulation and shows the convergence of \cref{prop:M}. The behaviour of the product \eqref{eq:phiprod} and the approach of $\E\Lambda_a$ to the constant \eqref{eq:mean} are shown in \cref{fig:partial}.
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.49\textwidth]{fig_phi.pdf}\hfill
+\includegraphics[width=0.49\textwidth]{fig_PhiM.pdf}
+\caption{Left: $\Phi(\beta)$ from the integral \eqref{eq:phiint} and as an average of $e^{\beta\Lambda_a}$ over samples of the Poisson process. Right: the decrease of $\Phi_M(2)$ to $\Phi(2)$ in \cref{prop:M}.}\label{fig:phi}
+\end{figure}
+
+\begin{figure}[ht]
+\centering
+\includegraphics[width=0.49\textwidth]{fig_partial.pdf}\hfill
+\includegraphics[width=0.49\textwidth]{fig_mean.pdf}
+\caption{Left: the distance $\abs{\log P_N-\log\Phi(\beta)}$, where $P_N$ is the product \eqref{eq:phiprod} stopped at $n=N$; it tends to $0$ for $\beta=2$ and $\beta=\frac72$, and grows for $\beta=6$. Right: $\E\Lambda_a=\gamma_0+\log a-\int_0^af\,d\nu$ approaching the constant \eqref{eq:mean}.}\label{fig:partial}
+\end{figure}

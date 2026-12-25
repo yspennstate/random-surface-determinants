@@ -1,0 +1,43 @@
+\section{Massive determinants}\label{sec:massive}
+
+With a mass the zero eigenvalue and the small eigenvalues need no separate treatment, and first moments are enough.
+
+\begin{proof}[Proof of \cref{thm:massive}]
+Fix $s>1$. As $\ell\to0$ one has $f_s(\ell)\sim\pi^2/(3\ell)$, and $f_s(\ell)\le C_se^{-s\ell}$ for $\ell\ge1$, so $\int f_s\,d\nu<\infty$ and $\Lambda^{(s)}$ is finite almost surely. By \eqref{eq:massdet}, $\log\det(\Delta_X+s(s-1))-AE(s)=\log Z_X(s)=-\Sigma_{\le a}-\Sigma_{>a}$, \phantomsection\label{nd:Sig}where $\Sigma_{\le a}$ and $\Sigma_{>a}$ are the sums of $f_s(\ell_\gamma)$ over the primitive closed geodesics $\gamma$ of $X$ with $\ell_\gamma\le a$ and $\ell_\gamma>a$.
+
+\emph{The long geodesics.} We show that on $X_g$, uniformly in $a\ge1$,
+\begin{equation}\label{eq:massR}
+\E \Sigma_{>a}\le\Bigl(1+\frac Cg\Bigr)\int_a^\infty f_s\,d\nu+o(1).
+\end{equation}
+For simple non-separating geodesics, Mirzakhani's integration formula \cite{Mir07} and \eqref{eq:V1} give
+\[
+\E\sum_{\ell_\gamma>a}f_s(\ell_\gamma)=\frac1{2V_g}\int_a^\infty f_s(x)\,V_{g-1,2}(x,x)\,x\,dx\le\Bigl(1+\frac Cg\Bigr)\int_a^\infty f_s\,d\nu,
+\]
+since $\frac x2\bigl(\frac{\sinh(x/2)}{x/2}\bigr)^2dx=\nu(dx)$. For simple separating geodesics the same formula, \eqref{eq:V1} and \eqref{eq:V2} give at most $\frac Cg\int_a^\infty f_s\,d\nu$. For the others take $K\ge1$ with $(s-1)K>1$ and put $T=K\log g$. Summing by parts and using \cref{lem:nonsimple}, with $N_1(L)=0$ for $L<1$,
+\[
+\E\sum_{\gamma\text{ not simple},\ \ell_\gamma\le T}e^{-s\ell_\gamma}=e^{-sT}\,\E N_1(T)+s\int_1^Te^{-sL}\,\E N_1(L)\,dL=O(1/g).
+\]
+Beyond $T$ no average is needed. Every surface of genus $g$ has at most $(g-1)(e^{L+6}+3)$ primitive closed geodesics of length at most $L$ \cite[Lemma~6.6.4]{Buser}, so
+\[
+\sum_{\ell_\gamma>T}e^{-s\ell_\gamma}\le s\int_T^\infty e^{-sL}(g-1)(e^{L+6}+3)\,dL\le C_s\,g\,e^{-(s-1)T}=o(1).
+\]
+This proves \eqref{eq:massR}.
+
+\emph{The short geodesics.} For fixed $a$ and $\eta>0$, the lengths in $[\eta,a]$ converge to the points of $\cP$ there \cite{MP}, and the probability that some geodesic is shorter than $\eta$ is $O(\eta^2)+o(1)$. Hence $\Sigma_{\le a}$ converges in distribution to $\sum_{\ell\in\cP,\,\ell\le a}f_s(\ell)$. With \eqref{eq:massR} and Markov's inequality this gives (a).
+
+(b) Every factor of $Z_X(s)$ lies in $(0,1)$, so $0<Z_X(s)<1$ and $Z_X(s)^\beta$ is bounded for $\beta\ge0$. The convergence of its expectation therefore follows from (a), and Campbell's formula evaluates the limit. Let $\beta<0$. The geodesics shorter than $1$ are simple and disjoint, so there are at most $3g-3$ of them, and each satisfies $Z_X(s)^\beta\ge e^{-\beta f_s(\ell_\gamma)}$. Hence, keeping only the non-separating ones,
+\[
+(3g-3)\,\E Z_{X_g}(s)^\beta\ge\frac1{2V_g}\int_0^1e^{-\beta f_s(x)}\,V_{g-1,2}(x,x)\,x\,dx=\infty,
+\]
+because $f_s(x)\sim\pi^2/(3x)$ and $V_{g-1,2}>0$.
+
+(c) The first moment of the lengths below $a$ converges to $\nu$: for the simple non-separating geodesics by the two bounds in \eqref{eq:V1}, and the others are $O(1/g)$ by \eqref{eq:V2} and \cref{lem:nonsimple}; non-simple geodesics are not short, so $f_s$ is bounded on them. Near $0$ the function $f_s\,d\nu$ is integrable. Hence $\E \Sigma_{\le a}\to\int_0^af_s\,d\nu$, and \eqref{eq:massR} gives $\E\log Z_{X_g}(s)\to-\int_0^\infty f_s\,d\nu=\E\Lambda^{(s)}$. To evaluate the integral, expand
+\[
+f_s(\ell)=2\sum_{n\ge1}\sum_{k\ge0}\frac{e^{-n(s+k)\ell}}n.
+\]
+The intensity satisfies $\int e^{-t\ell}\,\nu(d\ell)=\frac12\log\frac{t^2}{t^2-1}$ for $t>1$, and therefore
+\[
+\int_0^\infty f_s\,d\nu=\sum_{n\ge1}\frac1n\sum_{k\ge0}\log\frac{(s+k)^2}{(s+k)^2-n^{-2}}=\sum_{n\ge1}\frac1n\log\frac{\Gamma(s-\frac1n)\,\Gamma(s+\frac1n)}{\Gamma(s)^2}.
+\]
+Expanding the logarithms in powers of $n^{-2}(s+k)^{-2}$ gives the second expression in \eqref{eq:massmean}.
+\end{proof}

@@ -1,0 +1,1054 @@
+{
+  "labels": {
+    "eq:D": [
+      "1.2",
+      "1",
+      "equation.10"
+    ],
+    "eq:E": [
+      "1.1",
+      "1",
+      "equation.8"
+    ],
+    "eq:Es": [
+      "1.9",
+      "2",
+      "equation.30"
+    ],
+    "eq:La": [
+      "1.4",
+      "2",
+      "equation.17"
+    ],
+    "eq:split": [
+      "5.1",
+      "11",
+      "equation.102"
+    ],
+    "lem:deriv": [
+      "2.3",
+      "5",
+      "theorem.54"
+    ],
+    "lem:small": [
+      "5.1",
+      "12",
+      "theorem.106"
+    ],
+    "nd:A": [
+      "1.1",
+      "1",
+      "section*.4"
+    ],
+    "nd:Barnes": [
+      "1.2",
+      "2",
+      "section*.29"
+    ],
+    "nd:Bline": [
+      "2.1",
+      "4",
+      "section*.45"
+    ],
+    "nd:FT": [
+      "3",
+      "9",
+      "section*.84"
+    ],
+    "nd:G": [
+      "6",
+      "14",
+      "section*.121"
+    ],
+    "nd:Gamma": [
+      "2.2",
+      "4",
+      "section*.49"
+    ],
+    "nd:H1": [
+      "5.2",
+      "13",
+      "section*.113"
+    ],
+    "nd:K": [
+      "2.3",
+      "7",
+      "section*.68"
+    ],
+    "nd:Lam": [
+      "1.1",
+      "2",
+      "section*.19"
+    ],
+    "nd:Lams": [
+      "1.2",
+      "3",
+      "section*.32"
+    ],
+    "nd:Lone": [
+      "2.4",
+      "9",
+      "section*.78"
+    ],
+    "nd:Lsys": [
+      "5.1",
+      "12",
+      "section*.107"
+    ],
+    "nd:Ma": [
+      "4",
+      "10",
+      "section*.89"
+    ],
+    "nd:Nk": [
+      "2.4",
+      "8",
+      "section*.76"
+    ],
+    "nd:P": [
+      "1.2",
+      "2",
+      "section*.13"
+    ],
+    "nd:Phi": [
+      "1.1",
+      "2",
+      "section*.20"
+    ],
+    "nd:R": [
+      "2.3",
+      "6",
+      "section*.62"
+    ],
+    "nd:Ra": [
+      "4",
+      "10",
+      "section*.88"
+    ],
+    "nd:Rp": [
+      "4",
+      "10",
+      "section*.95"
+    ],
+    "nd:Sig": [
+      "7",
+      "15",
+      "section*.130"
+    ],
+    "nd:T": [
+      "2.2",
+      "5",
+      "section*.52"
+    ],
+    "nd:T2": [
+      "3",
+      "9",
+      "section*.85"
+    ],
+    "nd:TR": [
+      "2.3",
+      "6",
+      "section*.64"
+    ],
+    "nd:Us": [
+      "5",
+      "11",
+      "section*.104"
+    ],
+    "nd:V": [
+      "2.4",
+      "8",
+      "section*.72"
+    ],
+    "nd:X": [
+      "1.1",
+      "1",
+      "section*.3"
+    ],
+    "nd:Xg": [
+      "1.1",
+      "1",
+      "section*.11"
+    ],
+    "nd:YWQ": [
+      "5",
+      "11",
+      "section*.103"
+    ],
+    "nd:Z": [
+      "1.1",
+      "1",
+      "section*.7"
+    ],
+    "nd:arsinh": [
+      "2.3",
+      "7",
+      "section*.67"
+    ],
+    "nd:cheeger": [
+      "5.1",
+      "12",
+      "section*.109"
+    ],
+    "nd:det": [
+      "1.1",
+      "1",
+      "section*.6"
+    ],
+    "nd:eta": [
+      "6",
+      "14",
+      "section*.124"
+    ],
+    "nd:etasmall": [
+      "1.2",
+      "2",
+      "section*.23"
+    ],
+    "nd:f": [
+      "1.2",
+      "2",
+      "section*.15"
+    ],
+    "nd:flow": [
+      "2.3",
+      "6",
+      "section*.66"
+    ],
+    "nd:fs": [
+      "1.2",
+      "3",
+      "section*.31"
+    ],
+    "nd:gL": [
+      "2.2",
+      "4",
+      "section*.50"
+    ],
+    "nd:gam": [
+      "1.2",
+      "2",
+      "section*.16"
+    ],
+    "nd:h": [
+      "2.1",
+      "4",
+      "section*.46"
+    ],
+    "nd:la": [
+      "2",
+      "4",
+      "section*.41"
+    ],
+    "nd:lambda": [
+      "1.1",
+      "1",
+      "section*.5"
+    ],
+    "nd:norm": [
+      "5.2",
+      "13",
+      "section*.112"
+    ],
+    "nd:ops": [
+      "3",
+      "9",
+      "section*.81"
+    ],
+    "nd:pS": [
+      "3",
+      "9",
+      "section*.80"
+    ],
+    "nd:q": [
+      "2.2",
+      "6",
+      "section*.57"
+    ],
+    "nd:r": [
+      "6",
+      "14",
+      "section*.122"
+    ],
+    "nd:s": [
+      "2.4",
+      "8",
+      "section*.73"
+    ],
+    "nd:sbar": [
+      "5.3",
+      "13",
+      "section*.115"
+    ],
+    "nd:sigma": [
+      "6",
+      "15",
+      "section*.126"
+    ],
+    "nd:spar": [
+      "1.2",
+      "2",
+      "section*.27"
+    ],
+    "nd:tau": [
+      "3",
+      "9",
+      "section*.83"
+    ],
+    "nd:u": [
+      "2",
+      "4",
+      "section*.40"
+    ],
+    "nd:uzero": [
+      "2.3",
+      "6",
+      "section*.63"
+    ],
+    "nd:va": [
+      "2.2",
+      "5",
+      "section*.51"
+    ],
+    "nd:vbar": [
+      "2.3",
+      "6",
+      "section*.60"
+    ],
+    "nd:w": [
+      "2.3",
+      "6",
+      "section*.65"
+    ],
+    "nd:wn": [
+      "6",
+      "14",
+      "section*.119"
+    ],
+    "nd:zetaH": [
+      "1.4",
+      "3",
+      "section*.34"
+    ],
+    "nd:zetaR": [
+      "1.1",
+      "1",
+      "section*.9"
+    ],
+    "prop:M": [
+      "6.1",
+      "15",
+      "theorem.125"
+    ],
+    "sec:fill": [
+      "2",
+      "4",
+      "section.38"
+    ],
+    "sec:heat": [
+      "3",
+      "9",
+      "section.79"
+    ],
+    "sec:intro": [
+      "1",
+      "1",
+      "section.1"
+    ],
+    "sec:law": [
+      "4",
+      "10",
+      "section.87"
+    ],
+    "sec:massive": [
+      "7",
+      "15",
+      "section.129"
+    ],
+    "sec:moments": [
+      "5",
+      "11",
+      "section.101"
+    ],
+    "sec:phi": [
+      "6",
+      "14",
+      "section.118"
+    ],
+    "thm:fill": [
+      "1.5",
+      "3",
+      "theorem.36"
+    ],
+    "thm:moments": [
+      "1.2",
+      "2",
+      "theorem.21"
+    ],
+    "thm:phi": [
+      "1.3",
+      "2",
+      "theorem.24"
+    ]
+  },
+  "pdf": "96f1534257d33384902eb6495d0b332ad34be7d0ac96ba230404332d1ff69dff",
+  "review": {
+    "items": {
+      "70:B_1": {
+        "reason": "an expression built from the symbol listed in that row",
+        "row": 28
+      },
+      "70:B_2": {
+        "reason": "an expression built from the symbol listed in that row",
+        "row": 28
+      },
+      "70:C_0": {
+        "reason": "a local variable or auxiliary quantity used inside one argument",
+        "row": 0
+      },
+      "70:C_s": {
+        "reason": "a local variable or auxiliary quantity used inside one argument",
+        "row": 0
+      },
+      "70:D_{X_g}": {
+        "reason": "an expression built from the symbol listed in that row",
+        "row": 8
+      },
+      "70:F": {
+        "reason": "a local variable or auxiliary quantity used inside one argument",
+        "row": 0
+      },
+      "70:H_1^b": {
+        "reason": "an expression built from the symbol listed in that row",
+        "row": 69
+      },
+      "70:H_M": {
+        "reason": "an expression built from the symbol listed in that row",
+        "row": 16
+      },
+      "70:K_Z": {
+        "reason": "a local variable or auxiliary quantity used inside one argument",
+        "row": 0
+      },
+      "70:K_i": {
+        "reason": "an expression built from the symbol listed in that row",
+        "row": 27
+      },
+      "70:L'": {
+        "reason": "a local variable or auxiliary quantity used inside one argument",
+        "row": 0
+      },
+      "70:L^c": {
+        "reason": "an expression built from the symbol listed in that row",
+        "row": 24
+      },
+      "70:L_i": {
+        "reason": "an expression built from the symbol listed in that row",
+        "row": 27
+      },
+      "70:M_1": {
+        "reason": "an expression built from the symbol listed in that row",
+        "row": 65
+      },
+      "70:M_a^2": {
+        "reason": "an expression built from the symbol listed in that row",
+        "row": 65
+      },
+      "70:N": {
+        "reason": "a local variable or auxiliary quantity used inside one argument",
+        "row": 0
+      },
+      "70:N_\\delta^b": {
+        "reason": "an expression built from the symbol listed in that row",
+        "row": 70
+      },
+      "70:N_\\delta^{bq}": {
+        "reason": "an expression built from the symbol listed in that row",
+        "row": 70
+      },
+      "70:O": {
+        "reason": "standard mathematical notation that this paper does not introduce",
+        "row": 0
+      },
+      "70:O_\\eta": {
+        "reason": "a local variable or auxiliary quantity used inside one argument",
+        "row": 0
+      },
+      "70:O_n": {
+        "reason": "a local variable or auxiliary quantity used inside one argument",
+        "row": 0
+      },
+      "70:P_N": {
+        "reason": "a local variable or auxiliary quantity used inside one argument",
+        "row": 0
+      },
+      "70:R'_1": {
+        "reason": "an expression built from the symbol listed in that row",
+        "row": 64
+      },
+      "70:R_1": {
+        "reason": "an expression built from the symbol listed in that row",
+        "row": 63
+      },
+      "70:S_N": {
+        "reason": "a local variable or auxiliary quantity used inside one argument",
+        "row": 0
+      },
+      "70:T^2": {
+        "reason": "a local variable or auxiliary quantity used inside one argument",
+        "row": 0
+      },
+      "70:V_{g-1,2}": {
+        "reason": "an expression built from the symbol listed in that row",
+        "row": 53
+      },
+      "70:V_{g-2,4}": {
+        "reason": "an expression built from the symbol listed in that row",
+        "row": 53
+      },
+      "70:V_{g_i,n_i}": {
+        "reason": "an expression built from the symbol listed in that row",
+        "row": 53
+      },
+      "70:V_{h,b}": {
+        "reason": "an expression built from the symbol listed in that row",
+        "row": 53
+      },
+      "70:Z": {
+        "reason": "a local variable or auxiliary quantity used inside one argument",
+        "row": 0
+      },
+      "70:Z_{11}": {
+        "reason": "a local variable or auxiliary quantity used inside one argument",
+        "row": 0
+      },
+      "70:Z_{X_g}": {
+        "reason": "an expression built from the symbol listed in that row",
+        "row": 5
+      },
+      "70:\\Delta": {
+        "reason": "an expression built from the symbol listed in that row",
+        "row": 3
+      },
+      "70:\\Delta_{X_g}": {
+        "reason": "an expression built from the symbol listed in that row",
+        "row": 3
+      },
+      "70:\\R": {
+        "reason": "standard mathematical notation that this paper does not introduce",
+        "row": 0
+      },
+      "70:\\abs": {
+        "reason": "standard mathematical notation that this paper does not introduce",
+        "row": 0
+      },
+      "70:\\delta": {
+        "reason": "a local variable or auxiliary quantity used inside one argument",
+        "row": 0
+      },
+      "70:\\delta^2": {
+        "reason": "a local variable or auxiliary quantity used inside one argument",
+        "row": 0
+      },
+      "70:\\epsilon": {
+        "reason": "a local variable or auxiliary quantity used inside one argument",
+        "row": 0
+      },
+      "70:\\eta^2": {
+        "reason": "an expression built from the symbol listed in that row",
+        "row": 43
+      },
+      "70:\\gamma": {
+        "reason": "an expression built from the symbol listed in that row",
+        "row": 23
+      },
+      "70:\\gamma_1": {
+        "reason": "an expression built from the symbol listed in that row",
+        "row": 23
+      },
+      "70:\\gamma_k": {
+        "reason": "an expression built from the symbol listed in that row",
+        "row": 23
+      },
+      "70:\\hata": {
+        "reason": "a local variable or auxiliary quantity used inside one argument",
+        "row": 0
+      },
+      "70:\\lambda_0": {
+        "reason": "an expression built from the symbol listed in that row",
+        "row": 3
+      },
+      "70:\\lambda_1": {
+        "reason": "an expression built from the symbol listed in that row",
+        "row": 3
+      },
+      "70:\\mathbbZ": {
+        "reason": "standard mathematical notation that this paper does not introduce",
+        "row": 0
+      },
+      "70:\\mathfrak{sl}_2": {
+        "reason": "standard mathematical notation that this paper does not introduce",
+        "row": 0
+      },
+      "70:\\mathrm{SL}_2": {
+        "reason": "standard mathematical notation that this paper does not introduce",
+        "row": 0
+      },
+      "70:\\mathrm{area}": {
+        "reason": "standard mathematical notation that this paper does not introduce",
+        "row": 0
+      },
+      "70:\\mathrm{hi}": {
+        "reason": "a local variable or auxiliary quantity used inside one argument",
+        "row": 0
+      },
+      "70:\\mathrm{lo}": {
+        "reason": "a local variable or auxiliary quantity used inside one argument",
+        "row": 0
+      },
+      "70:\\mathsfL^b": {
+        "reason": "an expression built from the symbol listed in that row",
+        "row": 75
+      },
+      "70:\\mu": {
+        "reason": "a local variable or auxiliary quantity used inside one argument",
+        "row": 0
+      },
+      "70:\\operatorname{diag}": {
+        "reason": "standard mathematical notation that this paper does not introduce",
+        "row": 0
+      },
+      "70:\\operatorname{erf}": {
+        "reason": "standard mathematical notation that this paper does not introduce",
+        "row": 0
+      },
+      "70:\\phi_n": {
+        "reason": "a local variable or auxiliary quantity used inside one argument",
+        "row": 0
+      },
+      "70:\\pi": {
+        "reason": "standard mathematical notation that this paper does not introduce",
+        "row": 0
+      },
+      "70:\\pi^2": {
+        "reason": "standard mathematical notation that this paper does not introduce",
+        "row": 0
+      },
+      "70:\\pi^4": {
+        "reason": "standard mathematical notation that this paper does not introduce",
+        "row": 0
+      },
+      "70:\\tau": {
+        "reason": "a local variable or auxiliary quantity used inside one argument",
+        "row": 0
+      },
+      "70:\\theta": {
+        "reason": "a local variable or auxiliary quantity used inside one argument",
+        "row": 0
+      },
+      "70:\\varepsilon": {
+        "reason": "a local variable or auxiliary quantity used inside one argument",
+        "row": 0
+      },
+      "70:\\varepsilon_1": {
+        "reason": "a local variable or auxiliary quantity used inside one argument",
+        "row": 0
+      },
+      "70:\\zeta_\\mathrmR'": {
+        "reason": "an expression built from the symbol listed in that row",
+        "row": 7
+      },
+      "70:c": {
+        "reason": "a local variable or auxiliary quantity used inside one argument",
+        "row": 0
+      },
+      "70:d": {
+        "reason": "standard mathematical notation that this paper does not introduce",
+        "row": 0
+      },
+      "70:e": {
+        "reason": "standard mathematical notation that this paper does not introduce",
+        "row": 0
+      },
+      "70:e^8": {
+        "reason": "an exponential of quantities that are listed or local",
+        "row": 0
+      },
+      "70:e^L": {
+        "reason": "an expression built from the symbol listed in that row",
+        "row": 24
+      },
+      "70:e^\\betaAE": {
+        "reason": "an expression built from the symbol listed in that row",
+        "row": 6
+      },
+      "70:e^\\ell": {
+        "reason": "an exponential of quantities that are listed or local",
+        "row": 0
+      },
+      "70:e^{(1-s)x}": {
+        "reason": "an exponential of quantities that are listed or local",
+        "row": 0
+      },
+      "70:e^{-(\\ell-T)^2/4T}": {
+        "reason": "an exponential of quantities that are listed or local",
+        "row": 0
+      },
+      "70:e^{-(n-T)^2/4T}": {
+        "reason": "an exponential of quantities that are listed or local",
+        "row": 0
+      },
+      "70:e^{-(s+k)\\ell}": {
+        "reason": "an exponential of quantities that are listed or local",
+        "row": 0
+      },
+      "70:e^{-(s-1)T}": {
+        "reason": "an exponential of quantities that are listed or local",
+        "row": 0
+      },
+      "70:e^{-(t-1)/8}": {
+        "reason": "an exponential of quantities that are listed or local",
+        "row": 0
+      },
+      "70:e^{-(t-1)\\delta}": {
+        "reason": "an exponential of quantities that are listed or local",
+        "row": 0
+      },
+      "70:e^{-(t-x)^2/4t}": {
+        "reason": "an exponential of quantities that are listed or local",
+        "row": 0
+      },
+      "70:e^{-2\\piy}": {
+        "reason": "an exponential of quantities that are listed or local",
+        "row": 0
+      },
+      "70:e^{-2y}": {
+        "reason": "an exponential of quantities that are listed or local",
+        "row": 0
+      },
+      "70:e^{-4\\pi(g-1)E}": {
+        "reason": "an expression built from the symbol listed in that row",
+        "row": 6
+      },
+      "70:e^{-T/4}": {
+        "reason": "an exponential of quantities that are listed or local",
+        "row": 0
+      },
+      "70:e^{-\\betaf(\\ell)}": {
+        "reason": "an expression built from the symbol listed in that row",
+        "row": 11
+      },
+      "70:e^{-\\betaf_s(\\ell_\\gamma)}": {
+        "reason": "an exponential of quantities that are listed or local",
+        "row": 0
+      },
+      "70:e^{-\\betaf_s(x)}": {
+        "reason": "an exponential of quantities that are listed or local",
+        "row": 0
+      },
+      "70:e^{-\\betaf_s}": {
+        "reason": "an exponential of quantities that are listed or local",
+        "row": 0
+      },
+      "70:e^{-\\betaf}": {
+        "reason": "an expression built from the symbol listed in that row",
+        "row": 11
+      },
+      "70:e^{-\\ell(\\partialY)/4}": {
+        "reason": "an exponential of quantities that are listed or local",
+        "row": 0
+      },
+      "70:e^{-\\ell}": {
+        "reason": "an expression built from the symbol listed in that row",
+        "row": 16
+      },
+      "70:e^{-a}": {
+        "reason": "an expression built from the symbol listed in that row",
+        "row": 13
+      },
+      "70:e^{-k\\ell}": {
+        "reason": "an exponential of quantities that are listed or local",
+        "row": 0
+      },
+      "70:e^{-l/2}": {
+        "reason": "a local variable or auxiliary quantity used inside one argument",
+        "row": 0
+      },
+      "70:e^{-m\\ell}": {
+        "reason": "an expression built from the symbol listed in that row",
+        "row": 11
+      },
+      "70:e^{-n(s+k)\\ell}": {
+        "reason": "an exponential of quantities that are listed or local",
+        "row": 0
+      },
+      "70:e^{-n\\ell}": {
+        "reason": "an expression built from the symbol listed in that row",
+        "row": 18
+      },
+      "70:e^{-n}": {
+        "reason": "an exponential of quantities that are listed or local",
+        "row": 0
+      },
+      "70:e^{-sL}": {
+        "reason": "an exponential of quantities that are listed or local",
+        "row": 0
+      },
+      "70:e^{-sT}": {
+        "reason": "an exponential of quantities that are listed or local",
+        "row": 0
+      },
+      "70:e^{-s\\ell_\\gamma}": {
+        "reason": "an exponential of quantities that are listed or local",
+        "row": 0
+      },
+      "70:e^{-s\\ell}": {
+        "reason": "an exponential of quantities that are listed or local",
+        "row": 0
+      },
+      "70:e^{-t(\\frac14+r^2)}": {
+        "reason": "an exponential of quantities that are listed or local",
+        "row": 0
+      },
+      "70:e^{-t/4-(k\\ell_\\gamma)^2/4t}": {
+        "reason": "an exponential of quantities that are listed or local",
+        "row": 0
+      },
+      "70:e^{-t/4}": {
+        "reason": "an exponential of quantities that are listed or local",
+        "row": 0
+      },
+      "70:e^{-t\\Delta_X}": {
+        "reason": "an expression built from the symbol listed in that row",
+        "row": 3
+      },
+      "70:e^{-t\\ell}": {
+        "reason": "an exponential of quantities that are listed or local",
+        "row": 0
+      },
+      "70:e^{-t\\lambda_j}": {
+        "reason": "an expression built from the symbol listed in that row",
+        "row": 3
+      },
+      "70:e^{-t\\lambda}": {
+        "reason": "an expression built from the symbol listed in that row",
+        "row": 3
+      },
+      "70:e^{-t}": {
+        "reason": "an exponential of quantities that are listed or local",
+        "row": 0
+      },
+      "70:e^{2\\piix}": {
+        "reason": "an exponential of quantities that are listed or local",
+        "row": 0
+      },
+      "70:e^{4L_1}": {
+        "reason": "an expression built from the symbol listed in that row",
+        "row": 55
+      },
+      "70:e^{4\\pim}": {
+        "reason": "standard mathematical notation that this paper does not introduce",
+        "row": 0
+      },
+      "70:e^{L'}": {
+        "reason": "an exponential of quantities that are listed or local",
+        "row": 0
+      },
+      "70:e^{L+6}": {
+        "reason": "an exponential of quantities that are listed or local",
+        "row": 0
+      },
+      "70:e^{L-(1-\\varepsilon)u/2}": {
+        "reason": "an expression built from the symbol listed in that row",
+        "row": 24
+      },
+      "70:e^{L-\\absx-\\absy/2}": {
+        "reason": "an exponential of quantities that are listed or local",
+        "row": 0
+      },
+      "70:e^{L-\\absx}": {
+        "reason": "an exponential of quantities that are listed or local",
+        "row": 0
+      },
+      "70:e^{L-\\ell(\\partialY)/2}": {
+        "reason": "an exponential of quantities that are listed or local",
+        "row": 0
+      },
+      "70:e^{L-u/2}": {
+        "reason": "an expression built from the symbol listed in that row",
+        "row": 24
+      },
+      "70:e^{L_1/2}": {
+        "reason": "an expression built from the symbol listed in that row",
+        "row": 55
+      },
+      "70:e^{\\betaAE(s)}": {
+        "reason": "an exponential of quantities that are listed or local",
+        "row": 0
+      },
+      "70:e^{\\betaD_X}": {
+        "reason": "an expression built from the symbol listed in that row",
+        "row": 8
+      },
+      "70:e^{\\beta\\Lambda_9}": {
+        "reason": "an expression built from the symbol listed in that row",
+        "row": 13
+      },
+      "70:e^{\\beta\\Lambda_a}": {
+        "reason": "an expression built from the symbol listed in that row",
+        "row": 13
+      },
+      "70:e^{\\beta\\Lambda}": {
+        "reason": "an expression built from the symbol listed in that row",
+        "row": 15
+      },
+      "70:e^{\\beta\\gamma_0}": {
+        "reason": "an expression built from the symbol listed in that row",
+        "row": 12
+      },
+      "70:e^{kL_1}": {
+        "reason": "an expression built from the symbol listed in that row",
+        "row": 55
+      },
+      "70:e^{kL}": {
+        "reason": "an exponential of quantities that are listed or local",
+        "row": 0
+      },
+      "70:e^{l/2}": {
+        "reason": "a local variable or auxiliary quantity used inside one argument",
+        "row": 0
+      },
+      "70:e^{m(1-s)x}": {
+        "reason": "an exponential of quantities that are listed or local",
+        "row": 0
+      },
+      "70:e^{n+7}": {
+        "reason": "an exponential of quantities that are listed or local",
+        "row": 0
+      },
+      "70:e^{n_1+\\dots+n_k}": {
+        "reason": "an exponential of quantities that are listed or local",
+        "row": 0
+      },
+      "70:e^{x+7}": {
+        "reason": "an exponential of quantities that are listed or local",
+        "row": 0
+      },
+      "70:e^{x-C}": {
+        "reason": "an exponential of quantities that are listed or local",
+        "row": 0
+      },
+      "70:e^{y/2}": {
+        "reason": "an exponential of quantities that are listed or local",
+        "row": 0
+      },
+      "70:f^2": {
+        "reason": "a local variable or auxiliary quantity used inside one argument",
+        "row": 0
+      },
+      "70:g^2": {
+        "reason": "a local variable or auxiliary quantity used inside one argument",
+        "row": 0
+      },
+      "70:g^k": {
+        "reason": "a local variable or auxiliary quantity used inside one argument",
+        "row": 0
+      },
+      "70:g^{-1+\\eta}": {
+        "reason": "a local variable or auxiliary quantity used inside one argument",
+        "row": 0
+      },
+      "70:g^{-1/2}": {
+        "reason": "a local variable or auxiliary quantity used inside one argument",
+        "row": 0
+      },
+      "70:g^{-1/3}": {
+        "reason": "a local variable or auxiliary quantity used inside one argument",
+        "row": 0
+      },
+      "70:g^{-m_0}": {
+        "reason": "a local variable or auxiliary quantity used inside one argument",
+        "row": 0
+      },
+      "70:g_i": {
+        "reason": "a local variable or auxiliary quantity used inside one argument",
+        "row": 0
+      },
+      "70:j": {
+        "reason": "a local variable or auxiliary quantity used inside one argument",
+        "row": 0
+      },
+      "70:l": {
+        "reason": "a local variable or auxiliary quantity used inside one argument",
+        "row": 0
+      },
+      "70:m_0": {
+        "reason": "a local variable or auxiliary quantity used inside one argument",
+        "row": 0
+      },
+      "70:n^2": {
+        "reason": "an expression built from the symbol listed in that row",
+        "row": 18
+      },
+      "70:n^{-2}": {
+        "reason": "a local variable or auxiliary quantity used inside one argument",
+        "row": 0
+      },
+      "70:n_0": {
+        "reason": "a local variable or auxiliary quantity used inside one argument",
+        "row": 0
+      },
+      "70:n_i": {
+        "reason": "a local variable or auxiliary quantity used inside one argument",
+        "row": 0
+      },
+      "70:o": {
+        "reason": "standard mathematical notation that this paper does not introduce",
+        "row": 0
+      },
+      "70:q_i": {
+        "reason": "an expression built from the symbol listed in that row",
+        "row": 29
+      },
+      "70:r^n": {
+        "reason": "an expression built from the symbol listed in that row",
+        "row": 45
+      },
+      "70:r^{2n}": {
+        "reason": "an expression built from the symbol listed in that row",
+        "row": 45
+      },
+      "70:t^2": {
+        "reason": "a local variable or auxiliary quantity used inside one argument",
+        "row": 0
+      },
+      "70:w_1": {
+        "reason": "an expression built from the symbol listed in that row",
+        "row": 34
+      },
+      "70:x^2": {
+        "reason": "a local variable or auxiliary quantity used inside one argument",
+        "row": 0
+      },
+      "70:x^m": {
+        "reason": "an expression built from the symbol listed in that row",
+        "row": 16
+      },
+      "70:x_0": {
+        "reason": "a local variable or auxiliary quantity used inside one argument",
+        "row": 0
+      },
+      "70:x_i": {
+        "reason": "a local variable or auxiliary quantity used inside one argument",
+        "row": 0
+      },
+      "70:y^{1/4}": {
+        "reason": "an expression built from the symbol listed in that row",
+        "row": 44
+      }
+    },
+    "source": "ff27bcac910c1aa8654c173d074367a7487ea5e3c1a21454b440aefadd1f87a2"
+  },
+  "source": "ff27bcac910c1aa8654c173d074367a7487ea5e3c1a21454b440aefadd1f87a2",
+  "version": "1.0"
+}
