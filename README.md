@@ -4,7 +4,7 @@ Yitzchak Shmalo
 
 https://doi.org/10.5281/zenodo.25642077
 
-The paper (main.pdf; its source is main.tex with the files it inputs) and the code for its figures and table.
+The paper ([main.pdf](main.pdf); its source is main.tex with the files it inputs) and the code for its figures and table.
 
     python figs.py
 
